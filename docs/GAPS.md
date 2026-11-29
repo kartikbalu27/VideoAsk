@@ -19,3 +19,6 @@
     - I draft every label from 0.25 s contact sheets. The user checks only the rows I flag as uncertain, because most clips are clear-cut.
     - The `checked` column records who confirmed each row (`user` or `drafter`), so the report can say how many were checked by a person.
     - Confident rows have one labeller and no second check, so a mistake in a clear-looking clip could go unnoticed. As in Week 4 (gap 29), there's no agreement figure.
+45. **Jev's scores vary slightly from one call to the next.**
+    - Asking Jev again with the same 20 `d4_fall_forward` frames and the same question as Week 4 gave P(yes) within **0.01** of Week 4's on every look. Every look was on the same side of the 0.7 cut-off, and the event was identical (2.5–9.5 s).
+    - So Jev isn't perfectly repeatable. The cache keeps the first answer, so reruns of our tool give identical numbers. A fresh call can still move a look that sits within about 0.01 of the cut-off.
