@@ -1,0 +1,31 @@
+# Models and the text wrapped around the user's question. Edit here; no code changes needed.
+#
+# {question} is replaced by the user's question, unchanged. {lead_in} is replaced by the lead-in for the
+# number of frames shown at once (--frames). Only these two placeholders are filled in; any other braces
+# (such as the JSON shape below) are left as written.
+#
+# Jev with 1 frame gets the question alone, exactly as in Week 4, so the baseline matches Week 4.
+
+jev:
+  model_id: jev-1.14.0
+  price_per_m_input_tokens: 0.042   # USD
+  template: "{lead_in}{question}"
+  lead_in:
+    1: ""
+    2: "These are 2 frames from a camera, in time order, left to right. "
+    4: "These are 4 frames from a camera, in time order: left to right, then top to bottom. "
+
+gemma:
+  model_id: gemma-4-26b-a4b-it
+  price_per_m_input_tokens: 0.0     # AI Studio free tier
+  # The Week 2-3 JSON prompt, with "warehouse camera" made general.
+  template: |-
+    {lead_in}
+    Question: {question}
+    Answer with JSON only, in exactly this shape:
+    {"triggered": true or false, "confidence": a number from 0 to 1, "evidence": "one short sentence"}
+    "triggered" is true if the answer to the question is yes.
+  lead_in:
+    1: "You are looking at one frame from a camera."
+    2: "You are looking at 2 frames from a camera, in time order, left to right."
+    4: "You are looking at 4 frames from a camera, in time order: left to right, then top to bottom."

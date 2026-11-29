@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools==84.2.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "video-ask"
+version = "0.1.0"
+description = "Ask any video a plain yes/no question: did it happen, when, how sure, and the frames that show it (Jev or Gemma)."
+requires-python = ">=3.12"
+dependencies = [
+  "numpy==2.5.5",
+  "pillow==13.0.0",
+  "PyYAML==6.0.3",
+  "typesafe-sdk==0.7.5",
+  "google-genai==2.34.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest==9.0.3"]
+
+[project.scripts]
+video-ask = "video_ask.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

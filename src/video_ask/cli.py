@@ -1,0 +1,55 @@
+"""Command line.
+
+    video-ask --video clip.mp4 --question "Is anyone not wearing a high-visibility vest?" [--out out/clip]
+              [--model jev|gemma] [--every 0.5] [--frames 1|2|4] [--cutoff 0.7] [--dry-run]
+
+More subcommands (check-labels, evaluate) are added in later steps.
+"""
+
+from __future__ import annotations
+
+import argparse
+from pathlib import Path
+
+from . import __version__
+from .config import FRAME_CHOICES
+from .models import MODELS
+
+
+def _ask_parser() -> argparse.ArgumentParser:
+    p = argparse.ArgumentParser(prog="video-ask", description="Ask any video a plain yes/no question: did it "
+                                "happen, when, how sure, and the frames that show it.")
+    p.add_argument("--version", action="version", version=f"video-ask {__version__}")
+    p.add_argument("--video", required=True, type=Path, help="any video file ffmpeg can read")
+    p.add_argument("--question", required=True, help="a plain yes/no question, passed to the model unchanged")
+    p.add_argument("--out", type=Path, help="output folder (default: out/<video name>)")
+    p.add_argument("--model", choices=MODELS, default="jev", help="default: jev")
+    p.add_argument("--every", type=float, default=0.5, help="seconds between looks (default: 0.5)")
+    p.add_argument("--frames", type=int, choices=FRAME_CHOICES, default=1,
+                   help="frames shown at once, tiled in time order (default: 1)")
+    p.add_argument("--cutoff", type=float, default=0.7, help="a look is 'yes' when P(yes) >= this (default: 0.7)")
+    p.add_argument("--max-gap", type=int, default=1, help="'no' looks allowed inside one event (default: 1)")
+    p.add_argument("--max-requests", type=int, default=300, help="stop after this many new calls (default: 300)")
+    p.add_argument("--dry-run", action="store_true", help="count new calls and cost; call nothing")
+    return p
+
+
+def main(argv: list[str] | None = None) -> int:
+    import sys
+
+    argv = sys.argv[1:] if argv is None else argv
+    p = _ask_parser()
+    if not argv:
+        p.print_help()
+        return 0
+    a = p.parse_args(argv)
+    from .ask import run
+
+    out = a.out or Path("out") / a.video.stem
+    run(a.video, a.question, out, model=a.model, every=a.every, frames=a.frames, cutoff=a.cutoff,
+        max_gap=a.max_gap, max_requests=a.max_requests, dry_run=a.dry_run)
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
