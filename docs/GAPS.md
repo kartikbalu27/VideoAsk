@@ -22,3 +22,8 @@
 45. **Jev's scores vary slightly from one call to the next.**
     - Asking Jev again with the same 20 `d4_fall_forward` frames and the same question as Week 4 gave P(yes) within **0.01** of Week 4's on every look. Every look was on the same side of the 0.7 cut-off, and the event was identical (2.5–9.5 s).
     - So Jev isn't perfectly repeatable. The cache keeps the first answer, so reruns of our tool give identical numbers. A fresh call can still move a look that sits within about 0.01 of the cut-off.
+46. **The running question was dropped, so no question really needs motion.**
+    - The plan had a fourth question, "Is anyone running?", with three clips (walks then runs; one of two people runs; brisk walk as a look-alike). Flow kept producing unusable clips, mostly slow motion, even when told "no slow motion". So the question was dropped before any model saw it.
+    - That leaves three questions: `fall`, `vest` and `exit`. The brief doesn't name which non-fall questions to test.
+    - Running was the clearest test of whether showing 2 or 4 frames at once helps with motion (experiment C). Falls still partly test this (standing, then down), but a question that can't be answered from any single frame isn't tested.
+    - Real or filmed footage of running would fill this gap. Generated video seems poor at realistic running speed.

@@ -1,0 +1,23 @@
+clip_id,questions,source,lookalike,people,scene,notes
+d1_crate_sit,fall,week4,yes,1,week4_dev_warehouse,Week 4 dev; deliberate sit on a crate
+d2_lie_down,fall,week4,yes,1,week4_dev_warehouse,Week 4 dev; deliberate lie-down
+d3_kneel_shoe,fall,week4,yes,1,week4_dev_warehouse,Week 4 dev; kneels to tie a lace
+d4_fall_forward,fall,week4,no,1,week4_dev_warehouse,Week 4 dev; plain fall
+d5_fall_behind_boxes,fall,week4,no,1,week4_dev_warehouse,Week 4 dev; partly hidden fall
+ho1_sit_floor,fall,week4,yes,1,week4_loading_dock,Week 4 held-out; sits on the floor
+ho2_sit_crate,fall,week4,yes,1,week4_loading_dock,Week 4 held-out; sits on a crate
+ho3_lie_down,fall,week4,yes,1,week4_loading_dock,Week 4 held-out; deliberate lie-down
+ho4_fall_plain,fall,week4,no,1,week4_loading_dock,Week 4 held-out; plain fall
+ho5_fall_hidden_rack,fall,week4,no,1,week4_aisle,Week 4 held-out; partly hidden fall
+ho6_fall_hidden_cart,fall,week4,no,1,week4_aisle,Week 4 held-out; fall beside a cart
+ho7_crouch,fall,week4,yes,1,week4_aisle,Week 4 held-out; crouches
+ho8_walk,fall,week4,no,1,week4_aisle,Week 4 held-out; walks only (plain no)
+v1_vest_off,vest,flow_week5,no,1,week5_racking,takes the vest off
+v2_no_vest_enters,vest,flow_week5,no,2,week5_racking,a second worker with no vest walks in
+v3_vests_turning,vest,flow_week5,yes,3,week5_racking,all in vests; one turns away and bends
+x1_pallet_blocks,exit,flow_week5,no,1,week5_exit_wall,pallet pushed in front of the exit door
+x2_pallet_removed,exit,flow_week5,no,1,week5_exit_wall,pallet moved away from the exit door
+x3_pallet_beside,exit,flow_week5,yes,1,week5_exit_wall,pallet left beside the door; door clear
+m1_group_fall,fall,flow_week5,no,3,week5_racking,three workers; one trips and falls
+m2_group_sit,fall,flow_week5,yes,3,week5_racking,three workers; one sits on the floor
+m3_distant_no_vest,vest,flow_week5,no,4,week5_racking,small distant worker with no vest walks in at the back

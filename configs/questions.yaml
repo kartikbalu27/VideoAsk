@@ -1,0 +1,21 @@
+# The test questions for the Part 1 experiments. The tool itself takes any question typed on the command
+# line; this file only fixes the wording used in the experiments, so every run asks exactly the same thing.
+#
+# A fourth question, "Is anyone running?", was dropped on 2026-11-29: Flow kept making the running clips
+# slow-motion or otherwise unusable (docs/GAPS.md, gap 46).
+
+fall:
+  text: "Has anyone fallen and is now on the ground?"
+  needs: one frame; look-alikes are deliberate sits, kneels and lie-downs
+  yes_means: from the moment the person who fell is down (Week 4 `ground`) until they get up or the clip ends
+
+vest:
+  text: "Is anyone not wearing a high-visibility vest?"
+  needs: a one-frame state, often a small detail
+  yes_means: while at least one person in view has no hi-vis vest on
+
+exit:
+  text: "Is a pallet or object blocking the emergency exit door?"
+  needs: objects, not people
+  yes_means: while something stands in front of the exit door, so the door couldn't be opened and walked through
+

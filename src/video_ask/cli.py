@@ -3,7 +3,9 @@
     video-ask --video clip.mp4 --question "Is anyone not wearing a high-visibility vest?" [--out out/clip]
               [--model jev|gemma] [--every 0.5] [--frames 1|2|4] [--cutoff 0.7] [--dry-run]
 
-More subcommands (check-labels, evaluate) are added in later steps.
+    video-ask check-labels      validate data/clips.csv and every data/<clip>/labels.csv
+
+evaluate is added in Step 4.
 """
 
 from __future__ import annotations
@@ -38,6 +40,13 @@ def main(argv: list[str] | None = None) -> int:
     import sys
 
     argv = sys.argv[1:] if argv is None else argv
+    if argv[:1] == ["check-labels"]:
+        from .labels import check
+
+        ok, lines = check()
+        print("\n".join(lines))
+        print("PASS" if ok else "NOT PASSED (see FAIL / WAIT lines above)")
+        return 0 if ok else 1
     p = _ask_parser()
     if not argv:
         p.print_help()

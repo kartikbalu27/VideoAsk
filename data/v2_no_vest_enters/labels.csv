@@ -1,0 +1,3 @@
+question_id,kind,start_s,end_s,checked,notes
+vest,unclear,1.75,2.0,drafter,"only his leg is in frame at the left edge"
+vest,yes,2.0,10.03,drafter,"man in a grey T-shirt with no vest walks in at 2.0 (earlier than the prompt asked) and talks with her to the end"

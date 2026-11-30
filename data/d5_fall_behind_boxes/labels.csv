@@ -1,0 +1,3 @@
+question_id,kind,start_s,end_s,checked,notes
+fall,unclear,2.0,3.0,user,"falling, not yet down (Week 4 onset to ground)"
+fall,yes,3.0,10.03,user,"Week 4 label: leans/stumbles over the stack 2.0; descent hidden behind the stack 2.25-2.5 (only legs visible); on the floor left of the stack 2.75, still 3.0. Labelled fall per user decision 2026-11-19: stumble start visible, down visible"

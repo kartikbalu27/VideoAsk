@@ -1,0 +1,3 @@
+question_id,kind,start_s,end_s,checked,notes
+exit,yes,0.0,4.75,drafter,"loaded pallet on the hatched area directly in front of the door (checked at full size, 0.5 s); jack slid under it 3.5-4.5"
+exit,unclear,4.75,5.5,drafter,"pallet being pulled away to the left"

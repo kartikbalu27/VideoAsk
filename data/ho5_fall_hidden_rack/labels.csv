@@ -1,0 +1,3 @@
+question_id,kind,start_s,end_s,checked,notes
+fall,unclear,1.75,2.75,user,"falling, not yet down (Week 4 onset to ground)"
+fall,yes,2.75,10.03,user,"Week 4 label: trips 1.75 (arms up); falls sideways 2.0-2.25; down behind the box 2.5-2.75, head and shoulders visible beside it; moves on the floor (hands and knees) 4.25-6.0 but stays down; lying from 6.0"
