@@ -1,0 +1,32 @@
+# Part 1 experiments. Every experiment changes exactly ONE thing from the baseline; everything else stays
+# at the baseline. Every clip in data/clips.csv is asked its question(s) from configs/questions.yaml under
+# every setting, and results are reported per question.
+#
+# The cache (runs/answer_cache.jsonl) is keyed by model + image + prompt, so:
+#   - B at every 1.0 s and 2.0 s reuses A's frames (0 new calls); 0.25 s adds the in-between frames
+#   - E reuses A's answers (0 new calls)
+#   - re-running anything is free
+
+baseline: {model: jev, every: 0.5, frames: 1, cutoff: 0.7}
+
+experiments:
+  A:
+    title: Baseline
+    settings: [{}]
+  B:
+    title: How often it looks
+    settings: [{every: 0.25}, {every: 1.0}, {every: 2.0}]
+  C:
+    title: Frames shown at once
+    settings: [{frames: 2}, {frames: 4}]
+  D:
+    title: Model
+    settings: [{model: gemma}]
+    # Shortened 2026-11-29: the brief only asks that switching to Gemma be easy (shown in Step 1), so Gemma
+    # is run on 6 hard clips, not all 22: the 3 exit clips (Jev's weak question), a lie-down Jev called a
+    # fall, the borderline group sit, and the small distant worker with no vest.
+    clips: [x1_pallet_blocks, x2_pallet_removed, x3_pallet_beside, d2_lie_down, m2_group_sit, m3_distant_no_vest]
+  E:
+    title: Cut-off (our addition, not in the brief)
+    settings: [{cutoff: 0.5}, {cutoff: 0.6}, {cutoff: 0.8}]
+  # Cutting out the person: ON HOLD until the team confirms what it should mean.

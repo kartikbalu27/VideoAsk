@@ -4,8 +4,9 @@
               [--model jev|gemma] [--every 0.5] [--frames 1|2|4] [--cutoff 0.7] [--dry-run]
 
     video-ask check-labels      validate data/clips.csv and every data/<clip>/labels.csv
-
-evaluate is added in Step 4.
+    video-ask experiment A [B C D E | all] [--dry-run] [--max-requests N]
+                                run the Part 1 experiments in configs/experiments.yaml
+    video-ask evaluate          score every experiment from the cache (no API calls) -> reports/part1.md
 """
 
 from __future__ import annotations
@@ -47,6 +48,19 @@ def main(argv: list[str] | None = None) -> int:
         print("\n".join(lines))
         print("PASS" if ok else "NOT PASSED (see FAIL / WAIT lines above)")
         return 0 if ok else 1
+    if argv[:1] == ["evaluate"]:
+        from .evaluate import main as evaluate
+
+        return evaluate()
+    if argv[:1] == ["experiment"]:
+        from .experiments import run_all
+
+        e = argparse.ArgumentParser(prog="video-ask experiment")
+        e.add_argument("names", nargs="+", help="experiment letters from configs/experiments.yaml, or 'all'")
+        e.add_argument("--dry-run", action="store_true", help="count new calls and cost; call nothing")
+        e.add_argument("--max-requests", type=int, default=2500, help="stop after this many new calls in total")
+        a = e.parse_args(argv[1:])
+        return run_all(a.names, dry_run=a.dry_run, max_requests=a.max_requests)
     p = _ask_parser()
     if not argv:
         p.print_help()

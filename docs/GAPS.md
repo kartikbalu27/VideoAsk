@@ -27,3 +27,7 @@
     - That leaves three questions: `fall`, `vest` and `exit`. The brief doesn't name which non-fall questions to test.
     - Running was the clearest test of whether showing 2 or 4 frames at once helps with motion (experiment C). Falls still partly test this (standing, then down), but a question that can't be answered from any single frame isn't tested.
     - Real or filmed footage of running would fill this gap. Generated video seems poor at realistic running speed.
+47. **Gemma was run on only 6 clips, chosen after seeing Jev's results.**
+    - To fit the time available, experiment D was cut from all 22 clips to 6: the three exit clips, `d2_lie_down`, `m2_group_sit` and `m3_distant_no_vest`. The brief only asks that switching models be easy, which Step 1 showed.
+    - The six were picked *because* Jev struggled or was close on them. So D shows how Gemma does on hard cases, not how the two models compare overall.
+    - Gemma's accuracy on the other 16 clips, and so on the falls and the easy vest clips, is untested.

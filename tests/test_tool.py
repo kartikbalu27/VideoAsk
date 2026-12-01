@@ -219,3 +219,31 @@ def test_four_frames_end_to_end(tmp_path):
     with Image.open(calls[0]) as im:
         assert im.size == (1024, 768)
     assert r["evidence"] == ["evidence/e01_t0001.50_p0.90.jpg"]
+
+
+@needs_ffmpeg
+def test_retries_recover_from_a_flaky_model(tmp_path):
+    v = make_video(tmp_path / "v.mp4")
+    state = {"n": 0}
+
+    def flaky(image, prompt, model_id):
+        state["n"] += 1
+        if state["n"] % 2:  # every first attempt fails
+            raise RuntimeError("504")
+        return {"p_yes": 0.1, "latency_s": 0.0, "in_tokens": 1}
+
+    r = ask.run(v, "Q?", tmp_path / "o", call=flaky, cache_path=tmp_path / "c.jsonl", quiet=True, retries=1,
+                retry_wait_s=0)
+    assert r["failed_calls"] == 0 and r["answer"] == "no" and state["n"] == 8
+
+
+def test_experiment_settings_change_one_thing_each():
+    from video_ask.experiments import load, settings
+
+    base = load()["baseline"]
+    rows = settings(["all"])
+    ids = [sid for _, sid, _ in rows]
+    assert ids[0] == "base" and len(ids) == len(set(ids))
+    for _, sid, s in rows[1:]:
+        assert sum(s[k] != base[k] for k in base) == 1, sid
+    assert len([s for _, sid, s in rows if sid == "gemma"][0]["clips"]) == 6
