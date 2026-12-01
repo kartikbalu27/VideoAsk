@@ -60,13 +60,15 @@ def frame_name(t: float) -> str:
     return f"t{t:07.2f}.jpg"
 
 
-def extract_frames(video: Path, out_dir: Path, every: float) -> list[tuple[float, Path]]:
-    """Stream the video and save the frame at each look time. Returns [(time_s, path)] in time order."""
+def extract_frames(video: Path, out_dir: Path, every: float, full_size: bool = False) -> list[tuple[float, Path]]:
+    """Stream the video and save the frame at each look time. Returns [(time_s, path)] in time order.
+    full_size: keep the video's own resolution (for --crop person) instead of the 512x384 resize."""
     info = probe(video)
-    w, h = FRAME_SIZE
+    w, h = (info.width, info.height) if full_size else FRAME_SIZE
     size = w * h * 3
     out_dir.mkdir(parents=True, exist_ok=True)
-    proc = subprocess.Popen(["ffmpeg", "-v", "error", "-i", str(video), "-an", "-vf", f"scale={w}:{h}",
+    scale = [] if full_size else ["-vf", f"scale={w}:{h}"]
+    proc = subprocess.Popen(["ffmpeg", "-v", "error", "-i", str(video), "-an", *scale,
                              "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE,
                             stderr=subprocess.DEVNULL)
     saved: list[tuple[float, Path]] = []

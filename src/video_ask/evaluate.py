@@ -15,11 +15,14 @@ Scoring (per clip and question; "slack" is 0.5 s):
   start error  first overlapping event's start minus the interval's labelled start (negative = early).
   evidence     share of saved evidence frames (yes looks) inside a yes interval; looks in `unclear` are left out.
   looks        look-by-look accuracy against the labels, `unclear` looks left out (appendix).
+  no person    with --crop person: looks inside a yes period where the detector found nobody (so the model
+               was never asked).
 """
 
 from __future__ import annotations
 
 import csv
+import json
 import statistics
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -54,6 +57,7 @@ class ClipScore:
     looks_scored: int
     yes_looks_hit: int
     yes_looks: int
+    no_person_yes_looks: int
     calls: int
     cost_usd: float
     seconds: float
@@ -88,6 +92,8 @@ def score(setting: str, clip: str, q: str, result: dict, labels: list[Interval])
                 for e in events)
     timeline = result["_timeline"]
     ev_in = ev_scored = right = scored = yes_hit = yes_n = 0
+    people = result.get("_people", {})
+    no_person = sum(people.get(t) == 0 for t, _ in timeline if _inside(t, yes))
     for t, p in timeline:
         if _inside(t, unclear) and not _inside(t, yes):
             continue
@@ -104,7 +110,8 @@ def score(setting: str, clip: str, q: str, result: dict, labels: list[Interval])
     return ClipScore(setting, clip, q, truth=bool(yes), answer=bool(events), yes_intervals=len(yes), caught=caught,
                      false_events=false, start_errors=errors, evidence_in=ev_in, evidence_scored=ev_scored,
                      looks_right=right, looks_scored=scored, yes_looks_hit=yes_hit, yes_looks=yes_n,
-                     calls=result["looks"],
+                     no_person_yes_looks=no_person,
+                     calls=result.get("model_calls_all_looks", result["looks"]),
                      cost_usd=result["cost_usd_all_looks"], seconds=result["_seconds"], events=events,
                      timeline=timeline)
 
@@ -113,11 +120,12 @@ def _replay(s: dict, sid: str, clip: str, q: str, text: str) -> dict:
     out = OUT / sid / f"{clip}__{q}"
     try:
         r = run(DATA / clip / "clip.mp4", text, out, model=s["model"], every=s["every"], frames=s["frames"],
-                cutoff=s["cutoff"], max_requests=0, quiet=True)
+                cutoff=s["cutoff"], crop=s.get("crop", "none"), max_requests=0, quiet=True)
     except SystemExit as e:
         raise SystemExit(f"{sid} / {clip}: answers missing from the cache ({e}). Run that experiment first.") from None
     rows = list(csv.DictReader(open(out / "timeline.csv")))
     r["_timeline"] = [(float(x["time_s"]), float(x["p_yes"]) if x["p_yes"] else None) for x in rows]
+    r["_people"] = {float(x["time_s"]): int(x["people"]) for x in rows if x.get("people")}
     r["_seconds"] = sum(float(x["latency_s"] or 0) for x in rows)
     return r
 
@@ -127,7 +135,7 @@ def collect() -> tuple[list[tuple[str, str, dict]], list[ClipScore]]:
     scores = []
     for _, sid, s in rows:
         for clip, q, text in jobs():
-            if s["clips"] and clip not in s["clips"]:
+            if (s["clips"] and clip not in s["clips"]) or (s["questions"] and q not in s["questions"]):
                 continue
             r = _replay(s, sid, clip, q, text)
             scores.append(score(sid, clip, q, r, read_labels(clip)))
@@ -168,7 +176,7 @@ def _agg(cs: list[ClipScore]) -> dict:
 
 def _label(sid: str, s: dict) -> str:
     return "baseline" if sid == "base" else sid.replace("every", "every ").replace("frames", "frames ").replace(
-        "cutoff", "cut-off ").replace("gemma", "Gemma")
+        "cutoff", "cut-off ").replace("gemma", "Gemma").replace("crop_person", "person crop")
 
 
 def failure_strip(c: ClipScore, labels: list[Interval], dest: Path) -> None:
@@ -176,12 +184,17 @@ def failure_strip(c: ClipScore, labels: list[Interval], dest: Path) -> None:
     frames_dir = OUT / c.setting / f"{c.clip}__{c.question}" / "frames"
     yes = [iv for iv in labels if iv.question_id == c.question and iv.kind == "yes"]
     unclear = [iv for iv in labels if iv.question_id == c.question and iv.kind == "unclear"]
+    people_file = frames_dir.parent / "people.json"
+    people = json.loads(people_file.read_text()) if people_file.exists() else {}
     font = ImageFont.load_default(size=14)
     tw, th, cols = 192, 144, 7
     thumbs = []
     for t, p in c.timeline:
         with Image.open(frames_dir / f"t{t:07.2f}.jpg") as im:
+            sx, sy = tw / im.width, th / im.height
             im = im.convert("RGB").resize((tw, th))
+        for b in people.get(f"{t:g}", []):  # --crop person: the boxes that were cut out, in cyan
+            ImageDraw.Draw(im).rectangle([b[0] * sx, b[1] * sy, b[2] * sx, b[3] * sy], outline=(0, 220, 255), width=2)
         colour = (40, 170, 70) if _inside(t, yes) else (230, 160, 0) if _inside(t, unclear) else (90, 90, 90)
         cell = Image.new("RGB", (tw + 6, th + 26), colour)
         cell.paste(im, (3, 3))
@@ -241,6 +254,9 @@ def write_report(rows, scores: list[ClipScore]) -> Path:
     for name, exp in cfg["experiments"].items():
         exp_sids = [sid for e, sid, _ in rows if e == name]
         L.append(f"## {name}. {exp['title']}")
+        if exp.get("questions"):
+            L.append(f"*Run on the {' and '.join(f'`{q}`' for q in exp['questions'])} questions only: the others "
+                     "aren't about a person, so a person crop can't answer them (gap 49).*")
         if exp.get("clips"):
             L.append(f"*Run on {len(exp['clips'])} clips only: {', '.join(f'`{c}`' for c in exp['clips'])}. "
                      "Chosen because Jev struggled or was borderline on them, so this is not an overall comparison "
@@ -250,6 +266,8 @@ def write_report(rows, scores: list[ClipScore]) -> Path:
                  "Start error (s) | Evidence | Calls/clip | $ per 1000 clips | Model s/clip |")
         L.append("|---|---|---|---|---|---|---|---|---|---|")
         for q in qs:
+            if exp.get("questions") and q not in exp["questions"]:
+                continue
             for sid in (["base"] if name != "A" else []) + exp_sids:
                 cs = by.get((sid, q), [])
                 if exp.get("clips"):
@@ -260,6 +278,21 @@ def write_report(rows, scores: list[ClipScore]) -> Path:
                 lab = _label(sid, sids[sid]) if sid != "base" else "baseline"
                 L.append(f"| `{q}` | {lab} | {a['answer']} | {a['caught']} | {a['false_clips']} | {a['err']} | "
                          f"{a['evidence']} | {a['calls']} | {a['cost']} | {a['secs']} |")
+        if any(sids[sid].get("crop", "none") != "none" for sid in exp_sids):
+            L.append("")
+            L.append("**Looks with nobody found:** looks inside a labelled 'yes' period where the detector found no "
+                     "person, so the model was never asked (counted as 'no'). This doesn't count frames where some "
+                     "people were found but not the one that matters (e.g. the distant worker in "
+                     "`m3_distant_no_vest`, gap 50): the labels are per clip, not per person.")
+            L.append("")
+            for q in qs:
+                for sid in exp_sids:
+                    cs = by.get((sid, q), [])
+                    if cs:
+                        n = sum(c.no_person_yes_looks for c in cs)
+                        tot = sum(c.yes_looks for c in cs)
+                        who = ", ".join(f"`{c.clip}` {c.no_person_yes_looks}" for c in cs if c.no_person_yes_looks)
+                        L.append(f"- `{q}`: {n} of {tot}" + (f" ({who})" if who else ""))
         L.append("")
     # per-clip grid
     L.append("## Every clip under every setting")
@@ -278,16 +311,16 @@ def write_report(rows, scores: list[ClipScore]) -> Path:
         L.append(f"| `{c0.clip}` | {c0.question} | {'yes' if c0.truth else 'no'} | " + " | ".join(cells) + " |")
     L.append("")
     # failures
-    L.append("## Failures at the baseline (and with Gemma)")
+    L.append("## Failures at the baseline, with Gemma and with the person crop")
     L.append(f"Wrong answers, missed or false events, and catches that start more than {LATE_S:g} s late. "
              "Each strip shows every look with its P(yes). Border: green = labelled 'yes', amber = `unclear`, grey "
-             "= 'no'.")
+             "= 'no'. With the person crop, the cut-out boxes are drawn in cyan.")
     L.append("")
     if FAIL_DIR.exists():
         for old in FAIL_DIR.glob("*.jpg"):
             old.unlink()
     for c in scores:
-        if c.setting not in ("base", "gemma"):
+        if c.setting not in ("base", "gemma", "crop_person"):
             continue
         missed = c.yes_intervals - c.caught
         late = [e for e in c.start_errors if e > LATE_S]

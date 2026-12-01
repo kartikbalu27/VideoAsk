@@ -17,6 +17,8 @@ dependencies = [
 
 [project.optional-dependencies]
 dev = ["pytest==9.0.3"]
+# --crop person: the person detector Week 4 used (same pinned versions). Weights: models/yolo11n-pose.pt
+crop = ["ultralytics==8.4.215", "torch==2.15.0", "torchvision==0.29.2"]
 
 [project.scripts]
 video-ask = "video_ask.cli:main"

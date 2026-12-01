@@ -31,3 +31,18 @@
     - To fit the time available, experiment D was cut from all 22 clips to 6: the three exit clips, `d2_lie_down`, `m2_group_sit` and `m3_distant_no_vest`. The brief only asks that switching models be easy, which Step 1 showed.
     - The six were picked *because* Jev struggled or was close on them. So D shows how Gemma does on hard cases, not how the two models compare overall.
     - Gemma's accuracy on the other 16 clips, and so on the falls and the easy vest clips, is untested.
+48. **The person crop uses Week 4's detector, whose licence may not suit a product.**
+    - Experiment F finds people with YOLO11n-pose (Ultralytics), the same model and pinned version as Week 4, using its person boxes only.
+    - Ultralytics is AGPL-3.0. That's fine for this internship's experiments, but shipping it inside a closed product needs a paid Ultralytics licence or a permissively licensed detector instead, such as torchvision's Faster R-CNN (BSD) or RT-DETR (Apache-2.0).
+    - The crop only needs person boxes, so the detector can be swapped without changing anything else.
+49. **The person crop was run on `fall` and `vest` only.**
+    - `exit` asks whether a pallet blocks a door. It isn't about a person, so cutting out the person can't answer it, and F skips it.
+    - A general tool would need to choose, per question, whether a crop makes sense. The tool leaves that to the user (`--crop person` is off by default).
+50. **The person crop can only ask about people the detector finds.**
+    - A look where nobody is found scores 0 and is counted as "no". The report counts how many 'yes' looks this hits, so detector misses are visible, not hidden by a fallback to the whole frame.
+    - In `m3_distant_no_vest`, the small worker with no vest at the back of the aisle (about 75 px tall in the 1280×720 video) is never found at the detector size chosen before the run (1280 px, confidence 0.25). In a one-frame check afterwards, running the detector at 1920 px found them with confidence 0.82. This wasn't adopted, because it was chosen after seeing this clip.
+    - In the run, `m3` was still caught, but only at 9.0–9.5 s (5.25 s late): by then the distant worker had walked close enough to appear in the corner of a *nearby* worker's crop. So the catch was luck, not the crop working.
+    - The report's count of 'yes' looks with nobody found (0 for both questions) can't see this, because the labels say whether *someone* is a yes, not *which* person. Scoring each person would need per-person labels.
+    - Crops include parts of neighbouring people. In `v3_vests_turning` (everyone in vests), Jev said yes at 0.92–0.94 on crops of a worker bending over in a clearly visible vest, with another worker's legs at the crop's edge, vest out of view. That's a false alarm the whole frame didn't produce. Which of the two Jev was answering about can't be told from one score.
+    - A look's score is the highest over its people, and each person is asked about separately. Questions about how people relate to each other or to the scene ("is anyone standing too close to the forklift?") lose that context.
+    - The crop changes three things at once compared with a whole-frame look: the background is removed, the person is cut from the full-resolution frame (not the 512×384 resize), and the frame isn't squashed from 16:9 to 4:3. F measures their combined effect.

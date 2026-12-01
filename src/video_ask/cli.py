@@ -1,10 +1,10 @@
 """Command line.
 
     video-ask --video clip.mp4 --question "Is anyone not wearing a high-visibility vest?" [--out out/clip]
-              [--model jev|gemma] [--every 0.5] [--frames 1|2|4] [--cutoff 0.7] [--dry-run]
+              [--model jev|gemma] [--every 0.5] [--frames 1|2|4] [--crop none|person] [--cutoff 0.7] [--dry-run]
 
     video-ask check-labels      validate data/clips.csv and every data/<clip>/labels.csv
-    video-ask experiment A [B C D E | all] [--dry-run] [--max-requests N]
+    video-ask experiment A [B C D E F | all] [--dry-run] [--max-requests N]
                                 run the Part 1 experiments in configs/experiments.yaml
     video-ask evaluate          score every experiment from the cache (no API calls) -> reports/part1.md
 """
@@ -30,6 +30,9 @@ def _ask_parser() -> argparse.ArgumentParser:
     p.add_argument("--every", type=float, default=0.5, help="seconds between looks (default: 0.5)")
     p.add_argument("--frames", type=int, choices=FRAME_CHOICES, default=1,
                    help="frames shown at once, tiled in time order (default: 1)")
+    p.add_argument("--crop", choices=("none", "person"), default="none",
+                   help="person: ask about each person found, cut out of the frame (needs the [crop] extra; "
+                   "--frames 1 only). Default: none (the whole frame)")
     p.add_argument("--cutoff", type=float, default=0.7, help="a look is 'yes' when P(yes) >= this (default: 0.7)")
     p.add_argument("--max-gap", type=int, default=1, help="'no' looks allowed inside one event (default: 1)")
     p.add_argument("--max-requests", type=int, default=300, help="stop after this many new calls (default: 300)")
@@ -69,7 +72,7 @@ def main(argv: list[str] | None = None) -> int:
     from .ask import run
 
     out = a.out or Path("out") / a.video.stem
-    run(a.video, a.question, out, model=a.model, every=a.every, frames=a.frames, cutoff=a.cutoff,
+    run(a.video, a.question, out, model=a.model, every=a.every, frames=a.frames, cutoff=a.cutoff, crop=a.crop,
         max_gap=a.max_gap, max_requests=a.max_requests, dry_run=a.dry_run)
     return 0
 

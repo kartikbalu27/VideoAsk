@@ -1,0 +1,380 @@
+{"key": "13fa698d367e95b2368dd69eec19574635431ecbc38f049947fe97e0310e18ec", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[233.0, 212.7, 362.1, 635.6, 0.9]]}
+{"key": "08a874cd28b62c51f4edc422519dceabdcba33367c3b57ee9e39e0982823dce2", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[281.5, 215.7, 430.6, 615.2, 0.906]]}
+{"key": "f2560e768d67037e57666759c76bf16a464eddd4efde4c446c17abedaef4a612", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[356.4, 214.4, 494.9, 616.2, 0.902]]}
+{"key": "dc71bf299b37974122a3b660f1316425784d63f95c6f576e4f789938963419e9", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[434.2, 215.2, 606.9, 606.1, 0.907]]}
+{"key": "ec4cd2f910ebe15209011fe339933d1abcba4ed628ec20a57f0d6e0b0b6cdce2", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[555.6, 226.8, 680.3, 594.5, 0.905]]}
+{"key": "b5e381b3b42204f8e5ca33731c888e5de4537fed7b3fea40c21f192f69562ed0", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[594.9, 281.0, 736.5, 597.5, 0.913]]}
+{"key": "5c3c111c71e90d6dc1e4dc7cd5e7c557b3806d33eca94a9560174ed583e44be5", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[578.8, 284.9, 730.8, 597.8, 0.939]]}
+{"key": "89b245a8eca4a0ba36b719b927116ce7a7a93619a2be9d169c2566f1716dab2b", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[570.3, 259.1, 753.0, 599.5, 0.948]]}
+{"key": "88af7e1236e7c9392570300420ce426a9ad7f5d359f1b00ed06fdd762eb9fa20", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[576.2, 263.9, 753.8, 600.9, 0.949]]}
+{"key": "37844864813457fb0e853147e765eccb0b87b34341113dfdb8558b0c5a827128", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[588.3, 276.8, 753.6, 601.0, 0.939]]}
+{"key": "296560d18e7936733cd4babe98a833308e9c284a4b0b3e0f923098c7382da178", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[587.1, 277.2, 753.6, 601.2, 0.94]]}
+{"key": "d1170a35577f5b2305f4ff54c7463a008828ed20725cde8a6b48d8e9d42ec44a", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[585.0, 271.1, 753.6, 601.1, 0.943]]}
+{"key": "376305bec2536359f5e7fb8f3f49f529b56d78236b686d354ef5cfe33ae05ccf", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[589.3, 270.9, 753.8, 601.1, 0.938]]}
+{"key": "5d04051a11018f9eb3d3bd90b382bd8131a06561b1fdb892622ca40ac4869321", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[592.1, 276.1, 753.9, 600.6, 0.935]]}
+{"key": "01d5827aba4bc3e736d234f8e736ada6e4e8601cea3abee8d296f2de2b2f3705", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[591.1, 276.4, 754.0, 601.2, 0.936]]}
+{"key": "4d19da8f7b4edf3351377e010d425b259773408d32497c4deaa0353f97c78e81", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[591.2, 276.2, 754.2, 600.4, 0.935]]}
+{"key": "c4c0a463e6bd5e20770e1f7967e9c5ea498fe488fba22063bb41ec6ff447121b", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[591.0, 276.6, 754.3, 600.3, 0.935]]}
+{"key": "6afa3a0dd0414563b29552a05e65b69be54c0a4a694968d3a35fad2dde34785f", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[590.9, 276.2, 754.4, 600.7, 0.935]]}
+{"key": "b297036e670efc19ac90078a664353b1e8bd6f1071d5e30a8217f17153e9ede3", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[591.1, 275.2, 754.0, 600.9, 0.935]]}
+{"key": "9e4b0c318162a97c7c62fb8d23d41836ee3d727d6581d9eac5e0b1f8237a913d", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[591.0, 273.0, 754.1, 600.5, 0.935]]}
+{"key": "d1c37f4011c3e12baa56c36c66b904eed5befab814a10fea4e768c59b1715f3b", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[420.0, 206.9, 542.3, 571.4, 0.906]]}
+{"key": "02380fe99413f53d862eddc9d255a73419de79fb050f17db6d22408001ff3cb1", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[435.2, 202.7, 570.3, 556.5, 0.917]]}
+{"key": "564f91ae81d8a1ad3321b8ad437839e4d1914bdda607be3165cadb49a75bbfe3", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[462.5, 198.0, 608.6, 548.3, 0.921]]}
+{"key": "3b9c01361244cc54e6f84cd1f90c0ba097e558e9b73919d2c964631602f5283d", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[503.1, 199.6, 612.9, 583.2, 0.907]]}
+{"key": "8eaf2c12cde20a29ced6921d454762f31fb12915d10c47456dcee01dec91ea0a", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[477.3, 238.5, 628.0, 580.8, 0.925]]}
+{"key": "fbeb3f796130a933740dae2aa6f39ac1fa8b22b346bbd34e822eb3d49cbc5624", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[493.4, 316.9, 668.9, 551.4, 0.929]]}
+{"key": "903fe66b7ce911646aa92ba7a88ef75ca9cb17002e3232604f11205ee96fcc64", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[493.7, 345.8, 661.2, 592.2, 0.941]]}
+{"key": "2638f61063ae42e9eecfc84493697dfbb5e8327f69b2beea4286cdc4a9eca6be", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[506.4, 397.9, 711.5, 599.9, 0.932]]}
+{"key": "bb072fbbbd9eedb1501f6a2757209726d490e2982a48f3f520bdf2207e4b361f", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[423.5, 420.4, 744.3, 613.7, 0.927]]}
+{"key": "4a9390f461bad247ddd52a3b44cae7517ba126138be5807fd956df364c7c2d1d", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[411.1, 438.1, 759.0, 591.9, 0.88]]}
+{"key": "e4ced402088131407e576e2806ccc8cb6159b7c24b09c8adf26a79053b342aba", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[399.6, 409.0, 760.5, 606.4, 0.833]]}
+{"key": "cc8b49e8be9c9781f4b54752aee8d08c98797ca695500225fabb9cf6776d48f1", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[397.8, 427.2, 778.2, 603.2, 0.894]]}
+{"key": "13b5c80e8383e0720b5957987c13806410761b50a57921a9a251cc27b8587721", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[396.9, 433.0, 780.3, 606.4, 0.876]]}
+{"key": "601e2e7eb1b4faa45286d290e650ff7c684df65ec868ff0af035be71160fc27b", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[396.5, 440.8, 782.6, 607.8, 0.825]]}
+{"key": "e0dbe03db8678a701193232cf3a44d5a1f76f1d026c51c86efb60f703552a983", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[399.4, 443.2, 783.5, 604.4, 0.781]]}
+{"key": "b4f4e941238f8e42e206cd9f06ea237b116f86621baedb8e61b7c5a57a91456c", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[400.2, 443.5, 783.4, 605.1, 0.777]]}
+{"key": "75137d2bcb037bd2916b2458633b7cce008e530a6b839c0f387d7cf9046f9768", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[399.1, 444.7, 783.6, 605.1, 0.763]]}
+{"key": "ef6bba3abc16dfc4bbaef4bdeebabd3c536cc9d49891ce4edca3e8bef8c08a3a", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[400.2, 444.3, 783.3, 606.6, 0.762]]}
+{"key": "a9d8e8392fe63d4bb3c26312dd921ff684d70e956cb455f7ac950c0d9a2061c6", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[399.8, 445.1, 783.1, 609.2, 0.806]]}
+{"key": "7f7c3f8b77f14aa5f65e8bd527f7b52a87f1dbd08123914ad88c89d9b7639b1c", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[413.5, 443.2, 782.1, 603.5, 0.821]]}
+{"key": "251fe4479bf3fce8bf25aff207a79ae69a58d2283934d9151dc0c8def660696c", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[242.6, 160.5, 363.6, 461.3, 0.933]]}
+{"key": "07e478ce786287714e5e00381747acf2629e4a32fce6af2fef9d96856a2b78cd", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[260.2, 153.8, 409.8, 478.4, 0.921]]}
+{"key": "ac3360a55f91d56e66ecb0cf2948a9885a424dfb826f280e09a4f710cac343a2", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[308.8, 146.0, 459.0, 508.2, 0.932]]}
+{"key": "9b1e7a6cb25fa3dddf824bd769525e07969f5f1b43eda555f9635bab88a87bd5", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[372.0, 148.6, 521.8, 560.5, 0.933]]}
+{"key": "993e3c7d5500405b236e17569a44c7b3aec81cdabb0d9067ef2d6f61a93d7bcc", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[456.2, 193.9, 691.2, 614.4, 0.937]]}
+{"key": "d3c3b97409a76b184e78845927f4e6bf15ac743d7727cd28b74c2fd5d45016a0", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[504.8, 315.2, 714.2, 618.8, 0.933]]}
+{"key": "eb7d8cbf2451e16cad81790fe744a8ffc65546e78bdfab2ac702b421f60ed122", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[505.4, 337.7, 704.5, 615.0, 0.931]]}
+{"key": "9bc26398426bb1ca7f4406e4345797546b09f4c51c31c9786f73d3e0b652f24a", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[505.5, 338.5, 701.0, 616.5, 0.925]]}
+{"key": "ee0e49eafcc87372ca83415e71eb0467ac20806f82410b58f06ba6423834ddff", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[505.5, 339.5, 704.2, 617.0, 0.926]]}
+{"key": "19d46b468fd110df37b93c54483b89f5833236397d4ea3fc78a587c30037a13f", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[505.0, 339.2, 713.8, 617.7, 0.941]]}
+{"key": "56e8043c8b9123a202cdc69557ed0a2173eacddc136a032d0a571a8d7c21fb38", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[506.0, 341.2, 708.3, 615.8, 0.932]]}
+{"key": "aa622b229aaee8d27bbe85b9158961ba17b8450ecb58bb5d2482588870341bc0", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[505.5, 340.7, 705.0, 613.9, 0.93]]}
+{"key": "b5536635615377970d40de86bd493c730b1bf9d7b20a5490bed73aaf525ae082", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[506.7, 341.6, 702.7, 614.3, 0.922]]}
+{"key": "754be768ea0187cc1cc48d957032e0861051d40cec42fc036159672478820451", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[506.6, 342.0, 705.5, 614.5, 0.927]]}
+{"key": "7038e58ed7aa81c2ff8a208c1dd6b0783325ffe3178acd71c025054c4af7e2b7", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[504.7, 343.3, 705.3, 616.5, 0.934]]}
+{"key": "734bc5184b2ffd8561ba3a01733d7f7689b11caeba3d5e87d0206b7f6d4afa60", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[505.2, 341.7, 697.7, 615.0, 0.929]]}
+{"key": "bdbc973c5232f0264b38ad8c0ae571ccae1869c0576ee309be491ad357b058fb", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[513.8, 323.3, 700.9, 615.8, 0.913]]}
+{"key": "2d6074e5cfff3fec5550bd0d8617cfd5ba4bcb1865325e464ce111c21eab2242", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[506.9, 291.7, 696.2, 617.1, 0.948]]}
+{"key": "e84894fa9ae204fbd4604f298b372431d810697641d589ff7ba1c919f48dfbfd", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[508.7, 287.4, 696.4, 618.5, 0.942]]}
+{"key": "0af0353a6871069a89f4d40276af7eefa4822ee4b844dc903f82a7cc058ce958", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[510.7, 302.5, 697.3, 618.1, 0.934]]}
+{"key": "1736bd4b35e960ac823d5f20e5e39572138114c3f11e062cd7eb26d5c355a0d0", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[257.5, 182.4, 365.9, 466.4, 0.916], [1247.0, 170.5, 1280.0, 512.6, 0.264]]}
+{"key": "305aa1efb174102b2e9e8e28c7930b64a993c8e38c50ec973292383df7839357", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[292.4, 183.3, 399.9, 489.1, 0.916], [1246.1, 167.7, 1280.0, 513.4, 0.287]]}
+{"key": "687f09fee03ee0845f125d06bdef4b79d5b76ea9af71f606b388a53144bb154f", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[330.4, 182.0, 473.1, 534.1, 0.931], [1246.0, 169.2, 1280.0, 511.3, 0.29]]}
+{"key": "f1115ad4cc5ed3b98316b38f2d70dddf99294c105f568f04bc2afcf71d6d0635", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[396.7, 175.1, 534.7, 542.7, 0.923], [1245.7, 171.8, 1280.0, 510.6, 0.29]]}
+{"key": "64577a773d2c770d30f6f3b7b0a38534b5112dc72c28070bcf3ab07a758236bd", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[466.0, 204.8, 690.0, 571.2, 0.928]]}
+{"key": "e87ed7b27578cf62f80df0e5f0f55f523819b48819388dd9a85da155c6398a86", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[380.8, 416.5, 834.1, 621.2, 0.891]]}
+{"key": "f8d6d5a121b99d84728420bcebb09faea9f50b45de81a4a848aa45b76e69fb35", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[401.1, 383.7, 884.7, 627.7, 0.72]]}
+{"key": "166dfdceb6e86058f3c6dd33fe5073b935d9d7904d62de7645958115dbe086fd", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[330.5, 461.5, 890.8, 636.4, 0.786]]}
+{"key": "547819a4990216c8b5f36d3e429312d910ec39f2df21a9411658650ce3bbeadb", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[372.7, 429.7, 882.5, 630.4, 0.749]]}
+{"key": "2bdfff31b3bfe7681b107ad76889c68badc21411087253bac33f0afadb970884", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[372.2, 435.4, 883.4, 633.2, 0.738]]}
+{"key": "c7fd95525ead8f3f3111e979bf2ca1b11a241bd36fc20f8ef20ccb90a7ed146b", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[376.0, 433.2, 892.4, 633.1, 0.75]]}
+{"key": "b49afca7c8cb52f27a1aaecff7b6f8ea6d2a16585b67ea4cda097df3b4d87bd5", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[379.0, 435.3, 893.0, 633.9, 0.754]]}
+{"key": "e3e2350d5ec5c62c3f99aeece42c6316d1565b2517dc95a2f9f65d2ea6675359", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[339.5, 429.1, 890.4, 635.5, 0.776]]}
+{"key": "96fea17d840f5a07e47a0775dce5320de5f70bee54891e0b6c57612aa46c47a1", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[342.5, 429.0, 890.6, 635.6, 0.772]]}
+{"key": "0f595db359ad399ae5f21ca123fc1ec77b0abc8bf4d6ef05575b4463b5a764db", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[338.1, 429.5, 891.4, 636.5, 0.756]]}
+{"key": "4244328a0e1f93bb88892f34e95fad8f926dd6f078a1389a836d91c4cb10758c", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[380.6, 435.1, 892.6, 634.8, 0.762]]}
+{"key": "94ec1dd3d76411d3569fd02d7972975822e22314dd46dca305a13ccada829757", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[384.6, 434.9, 893.5, 634.5, 0.766]]}
+{"key": "04c7eab9985b957f475d0c5050357c64cbcfb92f427aff7e4f21ad78e816d023", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[342.0, 429.5, 890.1, 636.0, 0.77]]}
+{"key": "530f7fb95c2cb0235b6324abf953c4dfc887931abe92a9d279312deff923269c", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[337.4, 429.5, 890.5, 636.3, 0.757]]}
+{"key": "94a1b4f65d363dd3a16f1bda003c3b14fd9ee846a2d2cde5aefee36375389205", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[342.2, 428.6, 891.1, 636.4, 0.764]]}
+{"key": "1258c660739f29de65dd71a32701e255f54761812ae551e948188ce91587e129", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[932.8, 73.9, 1091.9, 560.9, 0.92]]}
+{"key": "69f2bf0cfe6e890eb457449cc267554f8d573b726186bc3e961827d5589a7f7c", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[921.2, 78.0, 1057.6, 541.2, 0.913]]}
+{"key": "d4b28ec7a5b37e7f89eda75abc885a80f658806df30aa154c7b9fd5cb6b3b349", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[817.9, 78.1, 1006.2, 531.0, 0.918]]}
+{"key": "352b5d76921b5b8086379e28f6441d7d15b0aae4f4cae9f9df23b996ded5c3fb", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[768.7, 70.0, 897.9, 530.4, 0.879]]}
+{"key": "931b3337d28b8b8d5c3c9596ac0383496e5696f7273a16d25f16abe48d3c714d", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[561.0, 103.1, 763.5, 277.8, 0.855], [559.4, 99.9, 877.1, 522.5, 0.824]]}
+{"key": "1685875bf6441b819b12b9a85fb499be7e4d8395eef21c31792ea76b6a008876", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[294.1, 343.0, 400.7, 564.7, 0.728]]}
+{"key": "5224d83c94eccf284038dcc4fe1c1428bae9f7d9292cc81a4f39ce3d5c6bf9d6", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[195.2, 408.9, 407.6, 625.8, 0.844]]}
+{"key": "8211d27537a45932ed118f5eaaefae78ef82b988f9bd4f6dffadab4664a75fe6", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[201.0, 402.9, 409.2, 594.6, 0.787]]}
+{"key": "5e666f2f484636f6e57cf5ab4f69168092b18ce2e1773f5f71d0a1196640617b", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[211.6, 405.9, 403.1, 586.3, 0.835]]}
+{"key": "59653e97bfa0e837366ab8ecac3194450aea6984c58e94cc539242ababc15c60", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[219.0, 396.5, 409.4, 595.4, 0.833]]}
+{"key": "72d3a186ae3574f004f1d9b0f313135679dd00d4c4e6789fcfedb19a809a5fd4", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[213.0, 379.5, 412.4, 597.1, 0.832]]}
+{"key": "2655eaaf0cc0abc704e40e6b8296eb82c498ccde6c7fe96eadc59c6216349b9b", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[207.8, 376.1, 412.6, 598.2, 0.84]]}
+{"key": "1543d36794d9095f5ebc35219a8b1660082faecd0072b6c3f38db6a88801505a", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[207.6, 376.4, 410.8, 601.3, 0.762]]}
+{"key": "80f7fd1c5e7296dc09f9a5eb99c49fb6f7be413b66f43a38b9341cba0ba1d7c8", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[205.9, 392.2, 411.6, 600.8, 0.772]]}
+{"key": "e2117463ffedeaeeb850a96926304c2537bf04ccb01f6dfb217a1056f6460861", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[206.6, 375.0, 411.5, 601.1, 0.851]]}
+{"key": "35ca2f383cdbef0f711987523191151ba5ea02e0dbb1e3d4ee4138908468b371", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[210.4, 379.1, 412.1, 598.0, 0.803]]}
+{"key": "3e7751bd6295750c227de33b40231836225a137e7b96c4e0d526cc906147b693", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[206.8, 379.9, 411.8, 599.5, 0.818]]}
+{"key": "a106faa8fbad1bc1f02238d17b84b90f051134b1bc1acb4938943f4809f0e69a", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[208.5, 396.9, 411.1, 600.1, 0.773]]}
+{"key": "1c2ca12e53c0aee8ea0702550b07a5eecab2b4da44ed030a28613ad8a342cfaf", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[211.7, 389.7, 410.4, 601.9, 0.812]]}
+{"key": "4351b3bcca73739e627f8973bc480fe1d63f53389cfc1e1a31631f3900b7094c", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[210.9, 406.5, 411.1, 602.4, 0.78]]}
+{"key": "538e33fffd61709bbfc9e03681fade9b1cf273b7d59552414404f4791e125138", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[319.3, 123.1, 469.2, 599.6, 0.92]]}
+{"key": "c6847255af254ff37f55b3e3c9ece91fb5cb36c9b251438b23bb0267643e8d02", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[378.1, 123.3, 554.0, 600.1, 0.914]]}
+{"key": "b7804e2d21a9dbf1553f58cdb9fa265ef00812021f756218ad5cde305b7a040b", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[489.1, 129.8, 668.8, 628.0, 0.911]]}
+{"key": "a3e406f3ab8c36026bc7c9c437f9ce1b7985c63bf6525709f1e97085e5448daa", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[550.7, 201.6, 740.1, 610.1, 0.933]]}
+{"key": "30b728f15a5dba3aa65a9bea36b5cda1c6e821012c2022232ab35c6cc29acea5", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[529.2, 302.8, 763.6, 604.6, 0.944]]}
+{"key": "c78e4271176b54c52d5a1018d78ff5d20235080cd6e36aac0c85c2a72285f93d", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[432.3, 290.2, 810.7, 618.7, 0.905]]}
+{"key": "2d1b580d197caf361bfc00b1bafcf3f5e9322125e8159dd98d63925893b1fcc1", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[401.1, 288.9, 800.0, 608.9, 0.803]]}
+{"key": "05d59444be4da785941eaae9157f7d8e07b66159805384f2120e13a119a69231", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[395.5, 285.6, 799.4, 615.5, 0.857]]}
+{"key": "cd46684dbcdcbed3631d9b19dbe2dc90e8eddb4cd6d6de8553ea76ea19e1932d", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[395.7, 285.9, 802.1, 628.5, 0.88]]}
+{"key": "5be007f921b9ac7f6ecfb0933ef34a73f7c0803c6fa0cb2cfb30b92747626f89", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[396.2, 285.0, 800.8, 628.5, 0.865]]}
+{"key": "14d05511c1b85d1a1c09f98699ecad8be957d7239d7593930e920dcde00b6718", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[396.2, 285.0, 801.9, 627.7, 0.861]]}
+{"key": "ac5b819ae42573961b044670fdb7a131d5b8b504b14fb9e5e7e2057d962412ea", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[395.6, 285.4, 801.9, 628.6, 0.854]]}
+{"key": "8e1c4f05cb3cf01455d6a59ac5666fd44b0dd9221ef804168cf6453a0299ae27", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[396.5, 284.9, 801.8, 631.3, 0.869]]}
+{"key": "294e7862667c0ebf43d40aa2b4ca8119e66668475d6331d18cdd9e1933f72c15", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[396.0, 284.7, 801.8, 630.5, 0.876]]}
+{"key": "abbf0f152ab0ee12138afb4738eaa1c5231417bc54e42ca9fbb37c5600411cde", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[396.2, 284.8, 802.1, 629.7, 0.873]]}
+{"key": "5476345fa281040e094d8dde634394f1b909e751fae526f7c7f1780e41578b82", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[395.4, 284.9, 802.3, 629.9, 0.859]]}
+{"key": "8f4cbbfacbe3d2adf851831cf90425afd085725abd3cd6d268904c2dfacfcaf9", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[395.3, 285.2, 802.2, 630.5, 0.871]]}
+{"key": "512bb815cda282841a7a386e3e38aae1a6f6ea1d9b4d2b245cddae31c9a8a60b", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[395.4, 285.5, 802.1, 630.1, 0.871]]}
+{"key": "39af551fe5fa03d83372e582fbaebb66a56e012888988eb36e7a088b5b6fa007", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[395.5, 285.5, 801.8, 630.9, 0.864]]}
+{"key": "33d22398ce58a38f7ff96a697793d1ddb68c4b92a6ad599291dac25604c1a93a", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[395.8, 286.0, 800.9, 630.0, 0.862]]}
+{"key": "d7b36b47ab21dd3d69d59b380ca88c5b49265f0b4bc2a4319a6aca46c36f0160", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[428.2, 142.4, 575.0, 537.3, 0.911]]}
+{"key": "df35e0ee1789f7652531e684846bbd9c6ed6bf9ae4722b605d5ed02a29963e9b", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[484.3, 134.5, 639.2, 597.0, 0.891]]}
+{"key": "b733e0d06a0992f9c78cce19ed62e97cdbed147da92be8d6f9f90b2167c78485", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[549.6, 122.8, 762.5, 671.7, 0.896]]}
+{"key": "813080ec0e0b5f9a199322d5b5676fd637d3d7a157cdcfb4585b4531706540a3", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[630.0, 180.6, 857.8, 710.5, 0.924]]}
+{"key": "9662f168507b6d26210825b975dc349d0cbc9200d9189280391297bc92f60c3e", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[634.8, 264.0, 907.0, 709.6, 0.923]]}
+{"key": "7020c76ecd46f71cf48ec2e2fe3add30c50f26496f8415bc273c571f425988ed", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[671.3, 237.2, 942.7, 709.1, 0.925]]}
+{"key": "b10de06354885c789f23501033ad4e37d30e6a287a6eccdae8350a5c666d424f", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[638.8, 224.7, 946.8, 704.3, 0.929]]}
+{"key": "26a3aa38d552a5c75c50676bc76e4a4b047b35f5dd37e4327c909ee4b95f94fe", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[639.1, 235.5, 941.7, 700.9, 0.936]]}
+{"key": "d1851049de3f0633f63556314bfbf9ddaf713c63faa91b814ce84d11f8c592e3", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[638.7, 239.7, 940.1, 699.9, 0.931]]}
+{"key": "2797d7412e7e5c3e52c0824c99c858512115b54c2a7aca29f0540d10ca5ee07b", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[638.6, 241.4, 938.6, 699.4, 0.93]]}
+{"key": "7ba3443887c8eb3d614b77cebf121d65c28b26f01323483835e11e997e8ff3e0", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[638.9, 241.4, 937.2, 698.8, 0.931]]}
+{"key": "99dc4a53a5aab048994063f52770718f41f09ecb8ad3f20e55a0f77a01083e3a", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[638.8, 240.2, 938.8, 699.7, 0.93]]}
+{"key": "54b1daf757f17bc8f350faa85e81af0fdb5108fe4d00b274abbc660053812d0a", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[638.1, 245.6, 940.5, 700.6, 0.928]]}
+{"key": "fe44896510369efc4d6aad46e34b69ef3d036c1724926b23582735f63bb5c491", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[638.2, 242.8, 941.4, 700.4, 0.93]]}
+{"key": "5c6499b5e171e94406aa58440aa42e6613b7b29666fa1e5fbe84ec76dda4f153", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[638.7, 242.6, 940.9, 700.3, 0.927]]}
+{"key": "6ec1896391bc2a73f71c01486592a4cc01f513b5932266d312db51a17e37cb34", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[638.5, 241.9, 940.4, 700.7, 0.928]]}
+{"key": "f4976da3d4b34bbfc47a41c92f67f040ac161be39dba4f6560639b3f0aaff51b", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[638.8, 240.7, 940.4, 700.4, 0.931]]}
+{"key": "8ccc8675fc8a1bde8562386c9764f11cfe6c5a07cae241493df3c938bf7907ec", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[638.8, 240.7, 941.3, 700.5, 0.923]]}
+{"key": "03b9816ab18152a18c5ed0c253463e3325845f87c991ec3c783d039734737817", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[638.6, 239.8, 941.6, 700.7, 0.924]]}
+{"key": "91950b6ee75d94f48965037389a2a32d3625c7b2605093775648ba2bb103c8bb", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[638.7, 241.5, 940.6, 700.8, 0.926]]}
+{"key": "4b3e448d5053128789a6e295d06aead69bd04db6e9fa9ed354030e75c5d0ee5d", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[381.8, 130.1, 519.5, 563.1, 0.913]]}
+{"key": "4f8c8a5a1430db09206d8f11b96aea47af2fd81a3a63cbb89806c91eee7d13a6", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[384.9, 130.5, 519.4, 563.3, 0.916]]}
+{"key": "1b9de17f22e11878a3444d90c264ab0ad5851f0abcd0f216d36e12dae0add856", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[402.2, 132.8, 530.9, 564.3, 0.917]]}
+{"key": "6a73c2af0c0951b5a7e5fafd7f521857d92e264356f7018963f4bfba27b7c178", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[436.2, 148.1, 601.3, 597.4, 0.911]]}
+{"key": "a5698b891ab0dc6ef192b9ec61df9ffa02c469c0b1e73b5c9b5e98c5cbf02f09", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[482.8, 170.7, 638.7, 605.3, 0.915]]}
+{"key": "ae479063070cd0056b463ee3b1581ec40f12c6c846d01332fd71d085c5ada4ff", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[506.5, 299.9, 680.1, 607.2, 0.921]]}
+{"key": "b793494d6525ba19bbabd26f9076e7b6296064f52e75cc989d6272b44592dc6e", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[466.5, 379.9, 713.1, 618.3, 0.892]]}
+{"key": "fca154ac7db26cd2a361b0eae40af270fdbf0b77e298fb7c93d08a2a21820a7a", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[470.4, 379.0, 759.7, 623.5, 0.907]]}
+{"key": "22fc5bd8159ceb6afb6c99504feaba9819a2b1cac012522143422de875685069", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[385.2, 393.8, 823.4, 580.5, 0.859]]}
+{"key": "13456fb78ffdc34442a83a8009d119325ae946c617fd286798b439acd5486e09", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[403.8, 419.5, 781.3, 583.8, 0.88]]}
+{"key": "9c097ecc1d528d1650f241b5965006be85cfe88cf04573806863055778f984b9", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[414.5, 416.8, 781.6, 558.5, 0.868]]}
+{"key": "599ba560380ec73898db1966a630a3665b0d3a64614d911e8c646cb944f5c047", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[416.1, 420.0, 783.3, 562.2, 0.854]]}
+{"key": "51476401b7407b07c44539dd2c1d2561f8285e93d3b55b3aad81ad41d17fe07f", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[416.8, 420.2, 783.4, 567.5, 0.86]]}
+{"key": "8b46d76e75b9efe3c3c30b6b32459610dec1b9da97d743af91fa9eee8264ff28", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[416.7, 422.7, 782.9, 572.5, 0.852]]}
+{"key": "68794f8d7390c73d8544f0aa2fe21756bf5f88ad16bb3f4c8dd9a6396c2dd535", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[416.2, 422.5, 783.0, 561.9, 0.849]]}
+{"key": "b188349ec88d7afff385f2382d4126cfafbca9df6d1f51cb8076288a42895304", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[415.7, 422.8, 781.9, 558.1, 0.835]]}
+{"key": "c774dd7d78ef40748865dcdbcd01246a4ce8b49e5a6e1c335e6cb42db4e09831", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[415.7, 422.7, 783.0, 559.3, 0.834]]}
+{"key": "6f59480ac4cb124b035268d9e982773e08282a99e0f5de7701cf7c066e9d6b6a", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[416.2, 422.5, 783.0, 559.9, 0.843]]}
+{"key": "d17881a01bf042ddf43b8f66b05b97dfed355ece354db3796d4bace588040566", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[415.9, 422.7, 782.5, 558.6, 0.845]]}
+{"key": "18361205568b2a5ae8649a5a0a71666d442f05c723f09522fcab5e46b46ec5c1", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[416.5, 422.1, 782.9, 566.4, 0.852]]}
+{"key": "96da7854d169df22f987d263defa141b1ec743c0011f92c139db670ee8741031", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[133.5, 154.8, 253.7, 600.6, 0.89]]}
+{"key": "7a47820c6018af371506f6d096077455ee8d5a33273029e15998c0d63c6d9c06", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[178.8, 159.4, 405.3, 590.9, 0.92]]}
+{"key": "94149901ee4ee6296e2b46fc5c4b33f1164bc84d680349e06a11ce06b81058e4", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[322.1, 145.6, 512.1, 587.9, 0.911]]}
+{"key": "03c3ee37080523258cd46490eacecc6e28dad81921de880b5cdbad48aba9130e", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[433.8, 146.5, 604.7, 584.3, 0.898]]}
+{"key": "f356b588a6ea9a056b3210da3bfc232ae3c673f4ce57370c2e8a723d34022e31", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[439.0, 165.1, 754.4, 586.6, 0.89]]}
+{"key": "1d8822948940180fb8857b054cc667c9ae409b7bd503f62fdf56c27f769e49f7", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[391.6, 387.0, 776.0, 652.7, 0.837]]}
+{"key": "d901ebd20f89691b41d5177ff1b81282d956a690acc7a7af70585ec6150d9b2e", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[346.0, 436.7, 864.3, 658.8, 0.814]]}
+{"key": "d2064b31bb6295a8a7c0a53d78f5f2d25313be609726f30bbff0e01273cd7e47", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[353.7, 455.4, 864.6, 669.2, 0.769]]}
+{"key": "ef06677fef4484fa6b97b32bb43356b35d06a6b000774ac8c61e8a6fec307308", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[345.2, 467.3, 830.9, 661.4, 0.814]]}
+{"key": "bab6d2ccb4a844431ac74a049c13fbc13c8de7e3a3936280dafa8cca2b3b4b30", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[353.5, 456.3, 823.1, 664.7, 0.857]]}
+{"key": "76b55839bd577c378d639ec9bf913c1685df78c3b2a967aac949df2a80b30bc3", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[350.0, 454.6, 810.3, 663.1, 0.864]]}
+{"key": "8ee3408acd835b56f18fb764b9cdffb3094c0aafcbec56719f5db193f8089b49", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[347.8, 459.5, 814.8, 661.8, 0.845]]}
+{"key": "6fa68944bed87273082b203ba35d0653b201367414a84e0a32f2adcabfca86f4", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[343.9, 457.7, 815.3, 657.8, 0.842]]}
+{"key": "feeb039ce90f8de6b06cae04066223c3b687b25b81d12e0c48fc2828ff647167", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[344.1, 445.8, 827.7, 658.5, 0.875]]}
+{"key": "2a9c1c020bf6e7b033adfb85f3677f6df48ef948e584bac53a5378a51daaef00", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[341.7, 445.1, 853.2, 655.9, 0.832]]}
+{"key": "bb4dde5fc56881352568cdb0ae03fa1eea952472ec7684b50ed73e60c19ffbdc", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[336.9, 446.7, 845.8, 658.2, 0.802]]}
+{"key": "eb5f6836423f078d75b7896a06b978ab98c96a1ce7a8583e5a0ebb8b7644fe6d", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[345.8, 440.9, 846.2, 654.3, 0.806]]}
+{"key": "95c82baae04c865599cd4fe11481d24ac6bcdaa894d3d44b5481b854ca6a3b1e", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[330.1, 444.5, 845.3, 658.5, 0.824]]}
+{"key": "f40d1782941688307ba5a12eb929ff0da7395423f575793880198bbb55a69192", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[329.3, 444.9, 843.7, 655.5, 0.836]]}
+{"key": "5c7ddd022e37c90403798fdeb83ce96f75b025128ab9a6e5bd248064cf99ab81", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[329.1, 441.1, 843.2, 654.5, 0.831]]}
+{"key": "7ab4c65ac8ed797bd7ea15598e0e757c728ffa57607e7014c352a4fd6f4713b4", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[572.1, 39.1, 688.6, 383.2, 0.919]]}
+{"key": "9055f3472bc546e43a3c533f61ceb554cd5113cd90e7245f6f86552fa3a320ef", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[574.9, 54.4, 696.6, 423.5, 0.916]]}
+{"key": "b25b88ac0b7635e90b0717c309ef4648b4ffc41b54cfb34ecb6718f5e336f71d", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[574.0, 59.8, 720.1, 468.1, 0.917]]}
+{"key": "ccbc65a1f2a65c89812df6b53eeb51d9b2f619ba69b5f8c6f23b073f2de93eb1", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[573.3, 86.1, 807.2, 545.5, 0.907]]}
+{"key": "aa9d067343f9426e8ba73fff24aac59047e18bd571aefc2b1982b57e37fd1762", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[554.0, 167.6, 869.3, 626.0, 0.892]]}
+{"key": "4fe596880bffc2eaa0a12a6cc64f820921fa0a4552d9f90af6af1e73dd96e48d", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[561.6, 334.6, 942.8, 645.9, 0.688], [807.9, 337.5, 948.2, 488.3, 0.602]]}
+{"key": "e5ec7eb0aec0deed1a8f7b909460ef81c3c9dc73f7302478aef0ae3006b194c1", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[698.1, 330.7, 929.0, 584.0, 0.869]]}
+{"key": "babcd63732d4f180bd73965c87219f82fb300a3e7c789e0ca413c694f841dac6", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[670.7, 326.3, 874.2, 597.9, 0.913]]}
+{"key": "86c8c7b03397b54ded66b9fb472b371ad043b3aad84e815871dadcc847f1c27a", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[669.4, 347.5, 836.4, 601.0, 0.904]]}
+{"key": "ce1d2e08469cb01f535531bd5268b48b5a64e6a10c83a0e71beb45dd1c5f7b17", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[610.0, 394.5, 795.3, 643.5, 0.692]]}
+{"key": "3af3eeb10dd192c518737b3c3306d0252d3f7a0195ac4c6c7b096844b08aa3ed", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[571.0, 407.7, 830.4, 677.8, 0.703]]}
+{"key": "60d45a581e9935fc50cedda33a7bbbe126da44d1975302bc9153d954b46b2ca0", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[577.6, 393.9, 829.7, 647.2, 0.836]]}
+{"key": "e6143440abfb7d2dbfc48c53b8034d07700743e3e74c2a18fd84d5ba91ac3eb5", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[586.0, 400.8, 833.4, 596.5, 0.787]]}
+{"key": "d86a5cedf2929112dd35dca627df76193cffa31c9d73bfab691cfcb7442d55ac", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[582.8, 403.9, 835.9, 595.3, 0.859]]}
+{"key": "6474e9769033e98ac43413b0e610b75fe59f337a3f3f1e836dd2e59392dda3ee", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[582.8, 405.4, 839.4, 645.7, 0.651]]}
+{"key": "9662d9da57e684de8bc5b53d93eb331e5d527a44f5b3441f385a594ad1398d60", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[584.1, 405.8, 839.4, 625.5, 0.598]]}
+{"key": "0cc155ffc077ec040d278cdfecc4a8858d1e717dbd22baee67a79ff874572cc9", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[582.6, 405.3, 841.1, 632.8, 0.887]]}
+{"key": "96c26753b7e005655d37c04a6116ece5391abf1093e9f83c3251919b984099b2", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[582.8, 408.4, 840.5, 636.3, 0.886]]}
+{"key": "794f096dbe81df3a0cb60d65d6d80e5f903874d1e899f527a95252d6bebcc06c", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[581.5, 412.8, 837.2, 637.8, 0.868]]}
+{"key": "1f2b36c6eec297803852f9c8e95eab78348b7469558b81c0e640383fa7ee7b63", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[581.9, 416.2, 836.9, 639.3, 0.879]]}
+{"key": "f31ec106827ae70734b45ea121059de7901b7fce75a88b20af0f90c0afa3d51e", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[637.8, 167.1, 728.2, 414.9, 0.905]]}
+{"key": "415f7b63994e592bc19b7be952240bb9912c0f55e2b97f0930ef2e4502ce5d65", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[621.7, 172.2, 726.5, 441.1, 0.907]]}
+{"key": "a9fd400f8b576fdbfffc14e65f1ab5089c6e8002872930e51b95fbb8f5a6205d", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[626.5, 173.9, 741.7, 482.6, 0.924]]}
+{"key": "827ac6b11731404d28f50b30d5d4d29a5b27860ae8e380dac8053e447f1b1560", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[584.3, 180.7, 783.8, 528.3, 0.927]]}
+{"key": "9452ec6c87af199377b1a0c5d93055cc745730b4d737ec08b54416c49cd28d10", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[661.8, 267.0, 798.4, 544.2, 0.916]]}
+{"key": "bdc32a159086dda81cd6795761cfa15b44d2167a1d626dade3fe1d17e8af2faf", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[666.4, 433.1, 836.4, 610.6, 0.899]]}
+{"key": "7a69b3ca0dc83dce7d5c46743c43bd770f2791b9526ebc6c0d72233574df073d", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[665.9, 459.7, 870.7, 624.2, 0.93]]}
+{"key": "78baa9e5d1b4f420105279ebf63f4b281a9d11238be586805858712a1a151c27", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[664.6, 459.6, 875.4, 619.1, 0.916]]}
+{"key": "2f49e70b0e823b10a31d71079471c9de0de9d5a162b5fd40b052e0d77c897f19", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[664.5, 458.7, 871.3, 620.4, 0.921]]}
+{"key": "f36b73b5d375906574be388797dc43c5a2201b56f89d4e66077232905161e4b3", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[664.9, 459.1, 871.5, 621.0, 0.87]]}
+{"key": "d158afb296be4daeb94205577569918f3c183267842e3c782c55f973a348e7b2", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[666.2, 457.0, 870.9, 619.3, 0.854]]}
+{"key": "ca91307d0f27fea2e1b5aead412df966f2b571ba376b97ba27a348f03b33ca45", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[665.8, 454.3, 868.9, 619.8, 0.807]]}
+{"key": "36055c7bcbf41447587050e7a098489a77a59210f92286b462dccd7c7922a626", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[666.2, 457.6, 870.0, 620.8, 0.88]]}
+{"key": "79d5fb329f07647856c6f7f024da9f91474153d48e41831dbab14296f494567c", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[667.9, 458.3, 869.4, 620.9, 0.906]]}
+{"key": "c40dce4eb9bf7427d037b566f2b1191403abf214b3d82fd52d4221e941368047", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[666.6, 457.1, 868.9, 621.2, 0.906]]}
+{"key": "00d342b23d9647bf59b68f9caa138524862fa9ed0accc299c5b73988013e9e3c", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[665.5, 458.4, 869.5, 622.4, 0.91]]}
+{"key": "3c6cea0be6ba3e3f311ca9873069127bd9053fcbf20ac5d1508a4d235f09c707", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[664.9, 458.4, 869.7, 623.0, 0.905]]}
+{"key": "72696a2efb9a16d24fe2ffacc5af59f2755358659a8029afa02fa9915ea305bc", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[663.5, 458.8, 869.7, 622.9, 0.904]]}
+{"key": "7b6bf80118a12578878584439366ccf53a8abfd24d336624bc4d7e29941ef61d", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[664.0, 458.0, 870.3, 622.0, 0.895]]}
+{"key": "f46df9470ba20e30d7b68f14fea0fb3ee80a73649e27f8a85356c81d58943078", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[663.9, 458.3, 870.1, 622.2, 0.906]]}
+{"key": "d10abc5231c11e9e91ee4f02c74e3236c1e1787cab42d2a4eea1999173ced36f", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[519.9, 116.2, 791.0, 715.4, 0.93]]}
+{"key": "bca669c141dc79632d5408bb05bc227c76a87dc11ae0a1212d23882d731388c3", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[519.1, 120.1, 750.3, 711.0, 0.933]]}
+{"key": "11bab972dc77618aa05dfc5cc74feffdf65199a9c971384892fe08b265c48631", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[574.3, 133.3, 750.1, 667.7, 0.91]]}
+{"key": "b28942d2c5a6357338acebc9936b3ecb43c3cfe2ab334cb3dd8904044d8a4ce7", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[589.8, 146.4, 791.6, 663.0, 0.914]]}
+{"key": "ce625113bbf78e5e78c8bbfd9224d7112b46efa704c662d22a5c1497ed019f6f", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[592.2, 257.6, 837.8, 670.6, 0.919]]}
+{"key": "3870187c88ca59b7258b03228d653cbb98606f66a37444493c6deae1d760488d", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[604.3, 290.6, 891.8, 672.1, 0.933]]}
+{"key": "5cd995a22c68114e2297b88359b636630bf2565d2afc5ae781a245c7065af5af", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[604.0, 300.7, 930.4, 671.2, 0.936]]}
+{"key": "2d511b5a5e96fbbf4ff6e8ad0592648a9cc6183848d7ac3034592431bebcd186", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[605.1, 305.0, 930.3, 671.1, 0.93]]}
+{"key": "c2402afba834ef13b906a6f99e79e03eda04bcf7e6e9c9d6789beec966ab1e0e", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[607.8, 305.6, 921.9, 671.3, 0.928]]}
+{"key": "459d04ee842c405371c47e77b04de44da5846c822fd1825a5d4ba6816c4bd711", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[609.5, 303.8, 918.5, 672.4, 0.925]]}
+{"key": "5683f9ff0985257635d34c8eaf809ec5accdfe89510f72547dba27317d8e2ace", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[607.9, 303.3, 915.9, 672.6, 0.925]]}
+{"key": "8acb6fe9eceb45dcf66df048c06963c19f36ed41f03fdabc4ddff34479c77345", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[608.0, 305.3, 930.7, 672.0, 0.934]]}
+{"key": "9c7caee8794ea6dce43834e79bd3b174d188507e583f73a976f9f5ebdc839c91", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[608.6, 305.9, 932.8, 670.9, 0.935]]}
+{"key": "3d6410bf6c4493bfa3c346345d296fb858a8edca89790dfea1f04385f094dacd", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[608.8, 306.7, 938.2, 670.6, 0.935]]}
+{"key": "d2d51b724575f9f0813ea5dd3f6a613a1af0d8169ec8f935d2ce4c1a6a8fd4e7", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[611.1, 305.7, 931.2, 670.2, 0.937]]}
+{"key": "362d0f7f5def1fcc4875b0e6a841bc0fd95c28be1488a71b8142aecaaa2422ff", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[613.4, 308.0, 943.6, 670.9, 0.938]]}
+{"key": "8246054b10f83808d5c3eee4c8a99581ad15ca7741aa9b429c49feabea956039", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[612.1, 311.3, 917.9, 671.7, 0.933]]}
+{"key": "b1a0eb863bddb8a619be9c57633084ee029b9403067477a0e5a993807d3fcf44", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[610.8, 314.0, 916.6, 671.4, 0.931]]}
+{"key": "2269956f4dd125969894e57c9eec366391946dbcf43c23db9542a88ace4e95e0", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[608.9, 314.0, 912.6, 670.7, 0.934]]}
+{"key": "f5db372d21e5d936968f71217d9a0567de0daa9b3237d771c23fabbb8eafb9a7", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[608.0, 312.5, 910.1, 670.4, 0.932]]}
+{"key": "cb1da74c1ee5179fb051040c28f682608d84c2eb99f95bd2a4ed781a2b4f099b", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[530.4, 191.6, 769.5, 714.9, 0.915]]}
+{"key": "545fe49638a53e727d75dc5a7b9ce908c83825b9b997c473d18677bf85a04502", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[534.4, 202.8, 768.0, 715.8, 0.92]]}
+{"key": "ac5dd0950bd0d4d356a980bd9a68f13aceefd66a4e02d94ce57720649a548845", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[564.5, 195.0, 775.5, 715.7, 0.936]]}
+{"key": "830768a7fb46c80c70d9b9d456074ed6b2cacde9e06bcedc0d4fd0963d6da806", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[550.4, 197.5, 735.7, 715.2, 0.908]]}
+{"key": "9474805bdced62b6dcd17f98dbc1d82678aea3467e76b77db9511d2846c80957", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[525.3, 181.9, 702.7, 715.7, 0.895]]}
+{"key": "a647020f8128d191886410adbc545105cb5c0527cdbccdf5c97d39d4567baf93", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[551.2, 184.8, 719.3, 705.1, 0.9]]}
+{"key": "ff581fa9f91d94cafefa761f34bd8bae77f08d48eca3ae5b685d0bd71f101d4a", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[576.5, 184.3, 723.6, 653.7, 0.891]]}
+{"key": "cf3107911d09aceddf9cab4c57ca6227b85097945925b050433cfa5e7a0f251a", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[573.7, 184.3, 723.8, 643.2, 0.902]]}
+{"key": "71055e27e5be7f94160034542eb0840aeb6aec920b3c214fb6d83072e3e5e5ba", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[583.8, 181.9, 712.0, 603.9, 0.901]]}
+{"key": "5fa871e62616ebc4d21a6da6e46907100a8b336f747812654d676c0fd00f7923", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[597.0, 184.9, 723.0, 601.2, 0.904]]}
+{"key": "a8777fe111aea9881e995d8875876074711e28a1db273dae723e993a1b94e29e", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[607.3, 186.5, 733.0, 570.1, 0.91]]}
+{"key": "4fadf172f5559d4e3b555ba693787ae3e7f2dbcabf3d0cd0f761eb5396ecc943", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[616.8, 186.2, 712.2, 572.4, 0.874]]}
+{"key": "ec0e1e4e64c91f808060926c88d29bfee1482756a3fa0cfee3f99b737fa6b437", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[592.6, 185.4, 710.1, 585.3, 0.919]]}
+{"key": "aa97684e89cc0e1f9011e3687916542c490a7033e1b4462476f4dc18d61df344", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[561.4, 191.3, 691.3, 587.6, 0.928]]}
+{"key": "9a70f8100ba74650483ea6166432968a4c0a91d93b59f6bae8fd1afff19182d8", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[567.0, 199.2, 701.6, 630.8, 0.907]]}
+{"key": "388e67b917492c221f8b9d62ae73766244e7f20502b00cfb86e33cd77035653e", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[573.0, 192.9, 724.0, 637.2, 0.92]]}
+{"key": "afd7c2e878921d07100cfd0a15ca08cb1ae74a971e67ec51b578c3ee371ea1fe", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[556.9, 198.9, 718.0, 693.8, 0.916]]}
+{"key": "faace2ef49ff2db0b8bc358fb2d9f9f3f63f7f49d91fc47ca9df57ab0c26aa4c", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[545.9, 199.4, 712.8, 706.3, 0.921]]}
+{"key": "cc3d69faecf3735ef32cd489f73b815ca727896bd7d9a9b161a2bb6a33f11929", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[537.9, 199.8, 738.8, 716.5, 0.926]]}
+{"key": "00fb8ea40a403aec288c7cf8fa51074450a6cd4d9b8c7d2ebc884241db61cc31", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[503.6, 212.3, 693.4, 717.0, 0.938]]}
+{"key": "1f14650bf66fd7f3ab3c38e76a28b02bec5a6702c5182361e367fe11ae93cbc7", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[709.7, 213.5, 894.1, 715.5, 0.896]]}
+{"key": "bbde76094f0cbff4846b04fe512d8971baa800e9de52080a96e51e4f18d535df", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[672.2, 206.4, 889.5, 715.0, 0.917]]}
+{"key": "ac91db5558e9909e80c380b1d1c53dc271f986d7ea3bb4d41315e0d25baea51b", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[637.5, 197.3, 878.5, 693.9, 0.921]]}
+{"key": "869409a9d87ff1880de33c91a75315a2acd4d867fa837c3861e82c3e98a62d91", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[563.9, 194.0, 814.8, 709.6, 0.915]]}
+{"key": "3a43331aa1676d4ad42b686e71ee6af5f2a87c98964f139c797369e9dd0691c2", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[546.7, 184.6, 720.3, 677.2, 0.908]]}
+{"key": "9ce2d7cac5c71b7221e68a917c789f3df9b706415691bafec760c93ee4348474", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[394.8, 182.9, 719.8, 679.2, 0.897]]}
+{"key": "172863cfb297229b9fcf0761b757102a712db08bdab2821d18d7c91f81f6e346", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[495.5, 194.0, 789.3, 681.1, 0.923]]}
+{"key": "892a7f88ab3d2a732f7e57f3351beb9bceb3776f37047309ae0f3abbec136dfe", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[694.3, 201.3, 940.1, 716.3, 0.926]]}
+{"key": "1870886d287f0a52b0054e15347808cb46f978bbbe787cdd84099f3368055bc6", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[733.5, 218.7, 929.0, 718.2, 0.916]]}
+{"key": "815448493fc9633ff985178173177a2e21799a7aa6c99b475e2818aff273b956", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[738.9, 215.0, 961.8, 717.5, 0.905]]}
+{"key": "db4cb72be6c5b7836cf0d481526cd67b5ccd73bddbe8ea200b859358a32584e1", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[743.8, 214.0, 948.2, 714.8, 0.901]]}
+{"key": "801aa6f22b00b71a64e37865992106d938b324fcbcb692ab0ccef0efb80e029b", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[746.4, 215.1, 944.2, 714.1, 0.919]]}
+{"key": "5c7cd4e3070ba415363cf7df5c44f4b8b7e99f3fc7ba54d37fcc6f1b8f05517a", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[745.0, 228.6, 946.6, 715.2, 0.918]]}
+{"key": "b04ead4e9b0e9e83acdb910ed314cf4228e9a3474d3a1b384964c45525af88a2", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[742.0, 218.4, 965.2, 714.3, 0.91]]}
+{"key": "be31964d13fcb50e89b2b373e18a56ff5fabfc58ac438904a8276f8f4589a61d", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[737.1, 231.4, 946.9, 714.7, 0.925]]}
+{"key": "7ad3b87d8a3b391cb46afb5d772daaa14b7417507d86a48a128041bff23b6e28", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[732.8, 238.0, 931.6, 716.1, 0.914]]}
+{"key": "00fdea4dddda850dea00c99716b245a3d967bc34974bbe0ce6d141317f6dd1da", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[736.3, 217.0, 925.5, 714.2, 0.912]]}
+{"key": "cfe170e17c0603de9bb238053d5d4262d695c7696056986a0da98c3221c47d93", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[729.8, 214.1, 977.8, 719.3, 0.907]]}
+{"key": "e297b851f2c50fc0f827c8bbac9ec241828eab07f5e30ec54c0c2eea92abc2a6", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[728.3, 217.3, 964.9, 718.2, 0.915]]}
+{"key": "4e4bdfac2e3a3e29b4584aa2e5a89c08ffc3967c07f080c865acc363d4e7d6f1", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[731.5, 215.6, 937.5, 719.6, 0.909]]}
+{"key": "f0ef1bcab6d7564f457ef662dd393e64caed77a1e18d931b1e7d3a74b419911a", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[443.2, 152.2, 654.6, 669.2, 0.916]]}
+{"key": "8cc41d46ac23442f70cb42df25faf0d0292208b30739e1ba4183891372d3ace4", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[469.9, 148.3, 692.8, 670.9, 0.914]]}
+{"key": "ba8ace92c965cd4e59a532d23a8c70e95780538a1759dac30acdd08906c5ad03", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[476.7, 146.2, 671.3, 670.1, 0.912]]}
+{"key": "cbef334011e84998dce304e8ab3f7a9cd41f6ae8c85ac1c4bab9ad9fe7789230", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[475.7, 149.1, 685.7, 671.0, 0.884]]}
+{"key": "f94363af31790a51977f7ba93c18dca5efde9fd5eb6306f8819e56c9505f15f1", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[474.8, 150.2, 687.4, 669.5, 0.899], [0.0, 96.1, 207.5, 613.9, 0.88]]}
+{"key": "a78eabff4a5c8d7b3d64c1db8bbf14502104c588a9511bc2e09d1718ab7db161", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[92.7, 103.8, 342.0, 636.1, 0.889], [464.3, 148.8, 619.4, 668.6, 0.872]]}
+{"key": "08100b50925b5d8d6a44e0ae98c561b99bb4ee4b5ebed69ad82d9a341602c833", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[195.7, 99.5, 432.7, 646.7, 0.908], [453.1, 153.3, 616.5, 669.5, 0.897]]}
+{"key": "f2f8a962179cf2967a0a737b0837ddb0c49e674e8707c8e3c48b721de2c459a7", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[446.5, 152.7, 650.3, 670.5, 0.922], [279.6, 96.6, 485.8, 643.3, 0.906]]}
+{"key": "99162b367fee3c915c7a5f529d0d725ec57c90c11d284dee83d425676fdc3351", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[492.6, 151.3, 691.8, 672.5, 0.924], [304.4, 108.1, 492.2, 676.1, 0.914]]}
+{"key": "0f6d9c1e9b31d43ece1c8d4343b2d90d4a4487e8e84ca3453588421b5048114c", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[529.0, 150.9, 703.9, 651.2, 0.924], [303.1, 113.2, 493.0, 680.7, 0.91]]}
+{"key": "1d8f1e0412bb23a46665912d5bff6744893edfe453d1b2a3c5681b29f1527f13", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[521.6, 150.4, 702.4, 647.1, 0.923], [303.9, 113.4, 493.8, 680.7, 0.915]]}
+{"key": "601cdea7f0628a12daced6d2ce9acbb45317f0de838e622a4ddbe59fc353ce93", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[532.1, 147.2, 708.5, 644.7, 0.919], [303.9, 116.6, 494.5, 681.3, 0.918]]}
+{"key": "cbc7c2a89418db719f9ce87ea775d4ca842bd87b67f4bbecd5bd9cd86ec0beff", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[301.3, 118.3, 494.4, 681.3, 0.918], [526.1, 147.4, 765.5, 644.0, 0.904]]}
+{"key": "47d7b92907298915bf099cb3433647ba631685f07e6fb63764bd031f4833b939", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[298.0, 117.6, 494.9, 681.3, 0.922], [521.5, 145.2, 801.7, 648.8, 0.912]]}
+{"key": "025c5c281eebd58a012713750942363dd185d0eca0cdc27f574aedc78e456569", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[297.2, 119.2, 496.0, 681.1, 0.923], [530.0, 150.9, 800.3, 644.6, 0.908]]}
+{"key": "37e1d641748ebfe4ca88dbe07bed6b47a0b93e38543d680493717c3902d6c215", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[297.9, 118.9, 495.8, 681.3, 0.924], [539.0, 147.5, 701.0, 644.2, 0.908]]}
+{"key": "22823e01e31db429c8a4a293628256249abacf237a9781968642a9e2fefe96d4", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[300.6, 115.1, 496.3, 681.6, 0.922], [542.2, 148.0, 718.3, 645.1, 0.92]]}
+{"key": "f80105ea9573c139a4f491e516b39d13f5fdaf7f54c6341d1e4b850a87970dcc", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[542.2, 147.8, 710.5, 645.3, 0.92], [305.1, 114.6, 497.2, 682.1, 0.919]]}
+{"key": "3d92d8ad492a8d7f83e9c3aeace747c23cfa7c49f8ab59f1bdcf5a5577e22c3b", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[541.6, 147.5, 710.7, 645.3, 0.919], [302.1, 114.0, 497.6, 682.5, 0.919]]}
+{"key": "ba9631b02e98353014cabc5eac457221b5aff5db219c1f22014045190722a83c", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[307.4, 117.2, 498.4, 683.2, 0.927], [539.3, 148.0, 711.7, 645.2, 0.916]]}
+{"key": "b5ee814cc2324fb13dd6fbff4fd9b30599b9ed167ee8abe3b5b34029f5d3a89f", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[365.3, 279.3, 568.3, 712.6, 0.919], [866.6, 225.5, 976.0, 496.2, 0.907], [633.2, 187.2, 703.4, 374.4, 0.86]]}
+{"key": "ce9f7b4675f794c5c19d7d103658b57c5a7eccab14f62bb974d7054451656e09", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[389.5, 291.0, 563.1, 712.3, 0.906], [861.1, 224.0, 980.5, 498.4, 0.88], [635.7, 187.7, 702.7, 374.4, 0.866]]}
+{"key": "7032b2664c8b533e25c60057d72954bcf6c523bbc2b83437b9dd28f64a482abb", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[383.1, 291.4, 558.8, 712.7, 0.923], [875.7, 227.0, 973.3, 508.4, 0.875], [634.8, 188.1, 701.6, 378.7, 0.849]]}
+{"key": "20810942c906966bcd26392455656ab0ffdeb00e0f7362670de0cb16c2791f39", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[362.2, 287.6, 549.4, 714.2, 0.913], [649.8, 188.7, 701.5, 379.3, 0.827], [864.4, 230.5, 966.6, 508.9, 0.827]]}
+{"key": "22b477d3ec44c0603584e658c272a94e4bc4147af3ecf632dc25853108c8c197", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[318.5, 287.1, 550.9, 714.9, 0.921], [632.6, 187.9, 699.5, 379.8, 0.874], [808.4, 236.4, 961.9, 509.1, 0.661]]}
+{"key": "36fd7c5de2effc778cc361cba9378fce79a72cfed0d14d96d0bac7af37924d5d", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[322.3, 295.1, 541.7, 712.5, 0.921], [877.5, 237.6, 965.0, 509.4, 0.881], [609.1, 185.7, 684.9, 379.6, 0.787]]}
+{"key": "44527d9e3d13e0fd40b173b9031407369160c895882db3670fc7964cde6b9cfa", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[389.0, 298.3, 573.0, 716.4, 0.922], [575.8, 185.7, 672.0, 382.5, 0.89], [862.5, 232.8, 955.0, 508.5, 0.87]]}
+{"key": "5f2fe4591ba996aacc7ae0ceaac497cc4d659da72a406de2d073341ce1c901f7", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[418.2, 300.9, 613.5, 716.1, 0.941], [868.9, 228.1, 960.5, 508.2, 0.864], [609.3, 187.3, 674.4, 382.7, 0.853]]}
+{"key": "20ca51a46e5f2259932b2ae6708836f61544789dc9e652ad11e01b2f551e67c9", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[436.9, 327.4, 609.3, 714.7, 0.935], [868.0, 225.8, 967.6, 499.5, 0.867], [606.9, 188.1, 677.3, 384.8, 0.856]]}
+{"key": "a7a129e820b1ef41b1e1887586b1f6d3e199a08288da968ea1f53be2de9677c8", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[387.6, 408.9, 590.7, 717.4, 0.928], [869.9, 226.5, 977.7, 500.5, 0.9], [614.2, 187.1, 682.7, 386.7, 0.844]]}
+{"key": "a825566148a356a7f25643998d2320bc053c507d115473386500c382811f88d5", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[386.2, 434.9, 586.8, 718.3, 0.93], [878.1, 221.5, 985.6, 492.0, 0.91], [618.5, 185.8, 690.0, 382.1, 0.891]]}
+{"key": "4b8a4b079c009e3313bdf9bbc9251c54ce6cc8f1b269c6c8651d31c35aa70dfc", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[389.4, 424.7, 588.6, 717.9, 0.925], [875.0, 220.9, 983.0, 490.6, 0.892], [616.8, 185.2, 688.8, 379.9, 0.883]]}
+{"key": "1482636dd6727a7fe02a4f85b23b5dcd15173a2a489a4353b6ba6e8416296e5c", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[395.8, 422.2, 594.8, 717.6, 0.939], [850.5, 220.9, 980.3, 489.7, 0.899], [614.5, 185.3, 683.5, 379.8, 0.869]]}
+{"key": "9a4bf3059af65e2b257632dda868520e9771a1f52a17eb49a9132a39e78858fb", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[416.0, 403.1, 608.6, 718.0, 0.93], [613.5, 184.9, 683.3, 379.7, 0.868], [863.2, 219.8, 972.0, 490.2, 0.866]]}
+{"key": "ef8b051f476b31867c1432b7fffca67e8ed8495801d74f440ca8578a70e9c38e", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[440.8, 345.7, 623.3, 717.3, 0.932], [615.9, 183.1, 691.2, 379.9, 0.899], [892.3, 222.0, 1006.6, 507.7, 0.817]]}
+{"key": "58b198c4cf87dad1e91c7ea4edf4943415371e0c2e764cf065098b7e0e236f25", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[395.1, 301.6, 599.1, 715.3, 0.942], [891.1, 226.5, 1033.5, 508.9, 0.919], [600.1, 180.8, 697.7, 378.1, 0.902]]}
+{"key": "69529574700bbce5a13193c60f1ec8610f7d1df9d64584bc5f140d03f1575ef0", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[412.1, 294.5, 620.5, 715.2, 0.942], [601.5, 181.5, 696.9, 378.2, 0.9], [863.6, 231.2, 1018.8, 519.4, 0.899]]}
+{"key": "3ad64ac2d57ad94e91d65678d5a97e01db8c7b370e11884e6dc5236838191425", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[481.0, 284.2, 675.0, 714.4, 0.933], [613.8, 183.9, 694.2, 375.3, 0.892], [832.2, 230.5, 985.3, 541.8, 0.814]]}
+{"key": "8d66f647feb10716e9ca02a9244e35d6cf66afc2528ac0e99631bd951b1e1918", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[508.0, 268.5, 679.8, 707.5, 0.924], [802.7, 235.9, 914.2, 547.7, 0.868], [608.9, 185.2, 680.9, 369.7, 0.863]]}
+{"key": "b6640dc89815b6d168230d0070cf2ea643e7761b7af04126a4905bddcc33e88b", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[776.7, 234.9, 885.0, 545.6, 0.897], [525.5, 255.2, 677.6, 674.1, 0.891], [603.8, 186.6, 667.1, 345.3, 0.802]]}
+{"key": "34a565d9cdd1253e7fe290e5194605e5a2b5513b207dad6b54ecead16b3a0dac", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[655.8, 185.0, 751.7, 443.3, 0.917], [1040.5, 226.5, 1195.2, 551.0, 0.91], [261.5, 213.4, 371.6, 538.5, 0.887]]}
+{"key": "6a2e4022d32b9dab252b928e853128797306099d42284eb7078cf7720dc685d1", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[656.8, 199.5, 757.5, 478.5, 0.916], [1040.8, 226.5, 1199.8, 550.2, 0.909], [259.1, 216.6, 372.0, 537.9, 0.878]]}
+{"key": "68717863bbc1380b68307d3399ca530887fce597e9f266a7f4262d679f7d79a4", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[658.0, 207.9, 771.5, 508.6, 0.92], [1040.6, 224.3, 1185.9, 550.4, 0.912], [259.3, 216.0, 369.2, 539.2, 0.887]]}
+{"key": "96bf08514cb16b5e8382672451dd4af20f571af1d7924977731cbc979d167bdd", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[1040.0, 227.3, 1170.2, 548.4, 0.909], [645.9, 214.9, 769.1, 556.3, 0.906], [250.1, 214.2, 368.8, 539.9, 0.88]]}
+{"key": "0b274dc758c2426ed66f00a43d3466aa067f6bb86d74b550c475ada12727ae0d", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[657.2, 225.4, 792.7, 583.3, 0.921], [1039.5, 229.3, 1167.7, 548.4, 0.918], [236.9, 212.5, 369.0, 538.4, 0.906]]}
+{"key": "5005346bc9611f011e3ca605eb743abafd4d18767d4250da7320560814f0ef93", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[642.1, 242.3, 787.1, 637.6, 0.924], [1041.0, 235.1, 1157.7, 549.8, 0.912], [241.2, 213.0, 368.6, 538.7, 0.904]]}
+{"key": "0e268e3b2664ed429a95c0909d3cc43d259f79209fc33bf4bd0146da81a84673", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[631.9, 268.7, 779.2, 629.5, 0.912], [1038.3, 230.1, 1160.0, 551.8, 0.901], [243.4, 210.8, 368.9, 538.5, 0.898]]}
+{"key": "d6d163ddf11f2631379c1f7cdcf4b1fccd42b9fa18b9446a051acddb8fe2e528", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[536.2, 377.4, 824.8, 611.9, 0.9], [1054.3, 226.4, 1144.4, 564.7, 0.869], [263.8, 205.8, 376.2, 538.1, 0.815]]}
+{"key": "2815df5d027c2e69ae70f568f1ce5b0d8a3b5a2e0b9df2252c31cf0a2f00c5e9", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[254.4, 195.0, 393.8, 509.0, 0.926], [1026.5, 223.5, 1157.3, 564.9, 0.904], [441.4, 417.8, 812.5, 638.2, 0.881]]}
+{"key": "d46b4fa5c496701e2ad90109c0a44d7053b4d31e41802654134e529641802f7b", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[290.5, 187.8, 422.8, 508.8, 0.923], [1036.2, 221.4, 1155.0, 570.9, 0.905], [432.1, 457.2, 812.4, 591.7, 0.865]]}
+{"key": "47438159de24ae2694de34fe389daa15efbd3ab2df1b37e728f77f189361a05f", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[299.4, 183.9, 431.1, 500.3, 0.922], [1038.2, 222.2, 1164.9, 571.1, 0.909], [427.2, 477.8, 815.4, 592.4, 0.888]]}
+{"key": "ffa57d5ae35d5b3471494d7b12f1ee4422e5e6ed57c6c00a7962d9f13e8c234c", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[293.7, 183.1, 422.9, 500.7, 0.926], [1050.0, 218.1, 1162.8, 570.9, 0.901], [429.3, 475.1, 815.3, 590.7, 0.88]]}
+{"key": "2bba342ca8d44b4e283b79d36279098f36305e8f567b6814539505081c8fbd32", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[293.7, 184.3, 420.4, 500.7, 0.927], [1050.1, 219.1, 1163.4, 570.7, 0.899], [429.5, 471.0, 815.7, 589.3, 0.855]]}
+{"key": "eb34129ca3542431446566de37c7f901a96d000b4f75620c393ae61d03877713", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[295.2, 184.5, 419.4, 500.5, 0.927], [1050.1, 218.5, 1159.7, 570.8, 0.896], [431.4, 467.9, 817.9, 588.0, 0.835]]}
+{"key": "93c165a7b47935ff4e8dc075174279b73b4afe8795b84f337aa1a2a0090e8ab8", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[295.0, 184.1, 420.0, 500.7, 0.928], [1050.1, 218.7, 1160.0, 571.0, 0.896], [431.5, 467.3, 817.8, 588.1, 0.833]]}
+{"key": "d1b2ada3d00d2820011b984c0aa4b0d310d61606f6ec1b7c4b1ce073076b8176", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[293.3, 183.1, 419.0, 500.9, 0.927], [1038.5, 221.0, 1161.7, 569.6, 0.908], [432.6, 464.7, 815.6, 588.7, 0.865]]}
+{"key": "043bce55c4f43e2f8644c96df8b67a99a630bcc9806171e78fa4c01589e89be9", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[292.7, 182.3, 418.3, 500.8, 0.928], [1049.6, 219.9, 1162.3, 570.3, 0.906], [433.0, 460.1, 815.0, 588.6, 0.861]]}
+{"key": "d27038fc4c323d5f44e7fad80f3caef9a2b49d0718c171f0e250d1f4574ca992", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[294.7, 182.1, 416.8, 500.7, 0.924], [1049.6, 221.1, 1161.6, 570.6, 0.904], [436.7, 451.4, 812.1, 588.8, 0.864]]}
+{"key": "872f9d697f056aabb4b6435db394d317164b44897038d84d1f9d8638457db63b", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[295.7, 181.4, 417.0, 500.4, 0.926], [1049.9, 219.2, 1159.0, 570.3, 0.9], [447.1, 443.5, 808.8, 588.0, 0.889]]}
+{"key": "95b512cc4291737d5c077109bcea07f7a4760e2f4889234344735edd617085b9", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[295.5, 180.9, 417.9, 500.4, 0.928], [453.5, 438.2, 807.2, 588.8, 0.914], [1049.6, 219.5, 1159.8, 570.3, 0.899]]}
+{"key": "0abad272c147fdd3d137bb8c8ae16db7f33b4b206cc01ca515c6bb21d0c68c0b", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[289.1, 229.5, 428.8, 618.0, 0.895], [714.3, 216.7, 811.4, 525.8, 0.883], [914.2, 175.4, 1023.3, 459.9, 0.847], [824.2, 149.9, 906.8, 370.7, 0.821]]}
+{"key": "f0669de64606e9ed0e8fced7121b179839c1d96d550c191c55ecb454641229ea", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[292.2, 229.9, 413.8, 621.9, 0.887], [722.2, 219.7, 808.1, 536.7, 0.871], [914.7, 175.2, 1023.1, 460.2, 0.85], [826.2, 148.8, 914.1, 373.7, 0.796]]}
+{"key": "36d62a965d2e05033c7a2da34a97bed60c0d26fba0fa8286745632ee2bd1c86a", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[692.9, 239.2, 812.6, 536.3, 0.905], [915.7, 175.2, 1025.0, 459.5, 0.851], [827.0, 149.0, 904.9, 374.1, 0.85], [284.8, 228.3, 410.9, 621.2, 0.822]]}
+{"key": "80eb008070c7a1e1d6423203d5b2203fc06e46257f7adc7af573b733a1a7914e", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[706.8, 239.6, 807.4, 536.3, 0.899], [257.3, 233.5, 407.7, 623.5, 0.879], [915.6, 176.0, 1024.9, 459.7, 0.864], [826.5, 149.2, 894.8, 373.6, 0.851]]}
+{"key": "59bd7af64423823cc6a1ce0577f40ae2eda608d511ae731acbbf32a6b9e5af5d", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[701.6, 229.9, 799.5, 536.1, 0.888], [236.6, 232.4, 406.0, 623.4, 0.883], [915.4, 176.3, 1018.1, 459.5, 0.876], [823.5, 149.8, 891.4, 373.4, 0.866]]}
+{"key": "26a3a63cf7e0fc6b7e7ec4ea22771012af2c65f64b347782f9ed8dab19d1d311", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[679.1, 234.4, 779.6, 537.4, 0.901], [916.1, 175.9, 1015.0, 459.8, 0.891], [279.3, 237.6, 412.4, 622.6, 0.888], [822.9, 149.3, 890.7, 373.5, 0.866]]}
+{"key": "51b419727788f0c98cccd5230012e93e8c4eaa0e9b4a37e153e3f6c76cf0539d", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[655.8, 284.0, 772.8, 559.6, 0.911], [917.9, 174.2, 1026.7, 460.3, 0.893], [280.4, 233.2, 417.8, 623.0, 0.891], [821.6, 150.7, 885.7, 374.5, 0.862]]}
+{"key": "8b921738d50107b71abe2e8f1874cc2dc67b2772989949389bb85569904a0d6f", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[600.6, 373.8, 764.1, 557.0, 0.923], [918.8, 169.9, 1019.3, 458.6, 0.889], [289.8, 229.2, 421.5, 622.7, 0.875], [821.0, 150.3, 894.1, 374.4, 0.874]]}
+{"key": "7551d66b268c703fe4aaa4560a9a7aa585b14e03b5475c8c1469287fa643a87d", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[586.2, 390.4, 755.5, 557.1, 0.93], [915.2, 169.3, 1024.2, 460.8, 0.907], [287.3, 229.5, 422.2, 621.3, 0.872], [826.3, 149.7, 913.8, 373.8, 0.815]]}
+{"key": "dc959a4bc0db3316924fc09013b80a42a3cd7d5f4123f5e2a2798fff69f2696d", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[920.9, 168.0, 1063.4, 461.1, 0.907], [574.7, 367.1, 794.3, 585.8, 0.906], [282.7, 233.0, 419.3, 621.6, 0.896], [826.5, 149.1, 922.4, 374.0, 0.829]]}
+{"key": "c4f917daf838ec3868c0e54a9e8cb0f10e6f3072fb7eb77f0bd2b5c6a9000be8", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[588.1, 361.2, 849.5, 596.7, 0.914], [921.6, 169.1, 1078.1, 459.9, 0.91], [289.1, 227.7, 420.8, 621.0, 0.876], [826.7, 149.0, 895.6, 374.3, 0.839]]}
+{"key": "853093e9393b13427d9916f6c76e7bf6c739ea024415b9607f3d6e39625fed97", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[921.5, 169.2, 1079.6, 459.7, 0.91], [585.6, 361.9, 852.0, 615.8, 0.908], [295.4, 222.2, 420.2, 619.2, 0.885], [825.6, 149.8, 892.5, 373.7, 0.849]]}
+{"key": "289faca3b9e0c6cece1d5086d047b39b8c3361f21c1e1816f9d8764f111fdf86", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[920.6, 169.4, 1080.6, 460.0, 0.91], [589.8, 360.5, 852.7, 605.6, 0.895], [297.8, 221.9, 421.4, 622.3, 0.882], [823.5, 150.6, 887.8, 373.1, 0.851]]}
+{"key": "56acb402144e2ead189ecd307510a44292809f19a41b17b4fd55d90ffb359d2c", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[920.7, 169.7, 1054.7, 459.0, 0.901], [588.6, 359.1, 851.6, 608.3, 0.899], [298.5, 225.3, 423.3, 622.3, 0.883], [822.2, 150.9, 887.3, 373.7, 0.845]]}
+{"key": "61bb2958a865aec605b42f31a2688361c3a9ef6e1f73be189df9b3d13279f9c0", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[587.0, 359.6, 851.6, 608.8, 0.899], [297.6, 226.5, 421.9, 621.7, 0.889], [822.4, 151.0, 887.4, 373.3, 0.864], [920.8, 172.6, 1022.8, 458.9, 0.858]]}
+{"key": "0d29364afa9cda2403a73cf750c2437c81eb68c61650fd1e2a19d0971291a671", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[586.4, 360.1, 851.0, 608.9, 0.903], [296.4, 228.4, 419.3, 619.7, 0.892], [920.1, 174.8, 1015.1, 456.7, 0.872], [822.4, 153.8, 886.0, 373.1, 0.857]]}
+{"key": "5932177083754b15acd6cda297e3e5920492f8d3c1810acfe2a9e5f4d9bf7565", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[586.5, 360.3, 851.1, 609.2, 0.902], [275.8, 230.1, 417.8, 620.9, 0.893], [918.2, 175.1, 1017.3, 456.5, 0.858], [821.6, 153.9, 891.9, 374.0, 0.853]]}
+{"key": "bc1452ad40ec59e0de2ade13fe073f5318d0b1f8b887943f604e3383e427a73d", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[585.6, 360.0, 851.4, 609.1, 0.903], [256.5, 230.3, 417.3, 620.6, 0.861], [820.9, 154.6, 885.7, 373.7, 0.861], [917.8, 175.2, 1016.8, 456.8, 0.841]]}
+{"key": "db9ff8d4d2b463b0b75e16c3c2cf9f12867227a5fcbadeaac6d8a2c299d302b5", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[586.2, 360.0, 851.6, 610.0, 0.905], [278.8, 229.5, 417.5, 620.8, 0.892], [820.2, 154.3, 890.2, 373.7, 0.851], [918.0, 175.5, 1022.1, 457.4, 0.834]]}
+{"key": "571b74e1bad6ec669bc7ee4b82dc9a0e5389f46edefd3c48a47cd9bb17003674", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[586.3, 360.0, 851.5, 610.6, 0.906], [277.1, 227.4, 419.0, 620.4, 0.887], [820.9, 153.7, 888.6, 373.8, 0.86], [919.4, 175.9, 1018.9, 456.0, 0.856]]}
+{"key": "652b6a887dd6559235d82a347277addf2b8ca110cd59600e99ab99ae7032db90", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[73.6, 412.8, 216.0, 700.7, 0.923], [885.3, 436.9, 1012.0, 718.3, 0.919], [943.4, 487.8, 1086.9, 719.0, 0.904]]}
+{"key": "f0393f053322dc6ff8cf6e3bf8b5adaf7a78d9e083b81efb935819fe0fd73596", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[885.0, 437.3, 1011.9, 718.4, 0.917], [85.0, 422.8, 204.2, 712.6, 0.9], [938.3, 488.1, 1085.3, 719.4, 0.896]]}
+{"key": "5f7bf8025f8506db2506e8743909bf6ee5d8d8cbcb6db21f718e04499532981a", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[887.1, 437.9, 1009.5, 717.8, 0.916], [935.9, 480.6, 1082.8, 719.1, 0.892], [92.9, 422.8, 239.7, 714.3, 0.888]]}
+{"key": "01b3b3507f3041ece03fcd65042c5e3c26d9df6bbd5aa7fd246bceb4b1b9e4b0", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[886.4, 434.1, 1010.5, 717.7, 0.915], [98.5, 417.0, 208.0, 712.8, 0.894], [934.1, 479.9, 1080.9, 719.6, 0.878]]}
+{"key": "057c78e6594e99b838499f68402a73f912e0cece0f9840b9a81bbf34f759fd44", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[844.2, 437.7, 1008.3, 715.6, 0.899], [91.8, 414.2, 225.6, 715.9, 0.899], [936.1, 479.2, 1081.0, 718.9, 0.877]]}
+{"key": "dbf46f369c34b70672ec3e72359173f41856ad2915dc6e6ab77e90dfbfdce60f", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[66.1, 421.6, 204.7, 700.5, 0.907], [937.9, 487.1, 1083.4, 719.6, 0.882], [834.0, 435.1, 1014.4, 719.0, 0.88]]}
+{"key": "b38b15be40434838f347d6fd5e06b2ae6eeeb7ff907a58c8314e89b96257f987", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[51.2, 438.6, 160.6, 702.9, 0.906], [875.3, 437.5, 1010.5, 718.5, 0.904], [940.8, 479.5, 1083.8, 718.9, 0.882]]}
+{"key": "83855ae3761626ce0f769bedc80e98c31f3e9b2a37187023a8919be99ed58ec7", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[887.4, 436.7, 1010.0, 717.9, 0.912], [937.9, 483.6, 1082.3, 719.9, 0.873], [56.2, 445.0, 176.7, 714.2, 0.873]]}
+{"key": "aa0080f868cdf30296ddee6ffb3053bdcb96d37b5e4cf7f792f95fca36906938", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[899.4, 441.7, 1012.4, 718.1, 0.913], [57.2, 442.6, 183.6, 712.4, 0.892], [937.3, 486.9, 1081.9, 719.5, 0.879]]}
+{"key": "ad5e9d4977a1249c18f1132b0f28595091f64c92ed85f4150498c0bc69b6e806", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[898.7, 439.0, 1014.0, 718.0, 0.913], [56.6, 436.5, 180.1, 711.0, 0.896], [935.5, 482.4, 1084.0, 718.1, 0.864]]}
+{"key": "abe62283c54860b7de44c7ec111854ec1bf970f8dd63324147bd14c209ece21e", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[896.7, 436.4, 1016.5, 718.2, 0.913], [60.8, 424.2, 173.1, 710.9, 0.899], [939.3, 489.1, 1086.9, 718.8, 0.892]]}
+{"key": "97b75aabf530545dfec33430c339dc5deac4d7e90d23f7c6625b756f3790cc22", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[882.9, 442.3, 1020.0, 718.0, 0.918], [53.0, 417.3, 154.8, 706.9, 0.896], [949.9, 491.9, 1091.0, 718.5, 0.892]]}
+{"key": "d9ec2f1a7ce2e8ffcf1f0a6fc7a450e660b4a150d239af1d0de4462caca2a20f", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[882.3, 442.4, 1022.1, 718.8, 0.914], [954.4, 491.0, 1095.4, 718.5, 0.886], [44.2, 420.3, 155.0, 713.1, 0.885]]}
+{"key": "f31958422b451ded655da867d0c527bdba29818019de9751cedf64b289c78baf", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[74.5, 417.5, 189.1, 700.1, 0.91], [885.0, 441.6, 1023.0, 718.6, 0.908], [949.5, 493.4, 1097.2, 717.8, 0.881]]}
+{"key": "c04ab9d6b1f7b355be9a53d211fd3e0b42088a7c4e927f177c04186816208309", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[91.0, 416.1, 241.6, 710.7, 0.914], [874.1, 435.3, 1023.9, 717.5, 0.91], [942.9, 493.6, 1096.9, 718.2, 0.876]]}
+{"key": "e7df419f816336fe20a594284b8f829227a5570c93aba8bb41dbfa15895658a6", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[86.6, 431.4, 210.0, 714.5, 0.917], [840.8, 423.2, 1022.6, 717.5, 0.883], [936.0, 495.8, 1096.3, 717.7, 0.876]]}
+{"key": "839bfff1c3533acef65ae8d7e941c133fc9bbb11f0c8c65a94886395165c0446", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[832.0, 430.1, 1009.9, 715.7, 0.915], [88.1, 432.1, 210.4, 713.3, 0.914], [939.4, 499.9, 1093.5, 718.2, 0.887]]}
+{"key": "e7ea154fd553779c150e044b348ecbff7d2525bee84b30e5a9b055067083e9a9", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[87.8, 432.1, 208.7, 712.7, 0.915], [828.6, 432.9, 965.2, 715.4, 0.903], [926.4, 497.1, 1071.4, 718.0, 0.888]]}
+{"key": "810c5f72a7adc77e9ca5aaaa77e0964cf1259f2ed0452453f377201206763291", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[88.9, 411.8, 215.1, 713.1, 0.915], [898.2, 488.8, 1041.5, 718.7, 0.901], [795.1, 399.9, 911.9, 717.1, 0.869]]}
+{"key": "b44f8a5966034f4a7742329c168ee84793fe30fd18da1ef765c009c82222eae4", "detector": "yolo11n-pose|conf0.25|imgsz1280|cpu", "boxes": [[750.1, 403.4, 898.3, 718.1, 0.92], [875.6, 487.5, 1019.5, 718.3, 0.892], [81.2, 406.2, 197.2, 709.0, 0.889]]}

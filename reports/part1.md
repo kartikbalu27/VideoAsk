@@ -83,36 +83,51 @@
 | `exit` | cut-off 0.6 | 2/3 | 1/2 | 0/1 | +2.75 | 100% of 7 | 20 | 0.713 | 2.8 |
 | `exit` | cut-off 0.8 | 1/3 | 0/2 | 0/1 | – | – | 20 | 0.713 | 2.8 |
 
+## F. Cutting out the person
+*Run on the `fall` and `vest` questions only: the others aren't about a person, so a person crop can't answer them (gap 49).*
+
+| Question | Setting | Answer right | Yes periods caught | False alarms ('no' clips) | Start error (s) | Evidence | Calls/clip | $ per 1000 clips | Model s/clip |
+|---|---|---|---|---|---|---|---|---|---|
+| `fall` | baseline | 12/15 | 6/6 | 3/9 | -0.25 | 78% of 97 | 20 | 0.712 | 2.6 |
+| `fall` | person crop | 12/15 | 6/6 | 3/9 | -0.25 | 79% of 99 | 27 | 0.964 | 3.4 |
+| `vest` | baseline | 4/4 | 3/3 | 0/1 | +0.00 | 100% of 43 | 20 | 0.714 | 2.5 |
+| `vest` | person crop | 3/4 | 3/3 | 1/1 | +0.00 | 87% of 39 | 44 | 1.572 | 5.6 |
+
+**Looks with nobody found:** looks inside a labelled 'yes' period where the detector found no person, so the model was never asked (counted as 'no'). This doesn't count frames where some people were found but not the one that matters (e.g. the distant worker in `m3_distant_no_vest`, gap 50): the labels are per clip, not per person.
+
+- `fall`: 0 of 80
+- `vest`: 0 of 44
+
 ## Every clip under every setting
 ✓ = right answer, ✗ = wrong. Y/N is the tool's answer. A blank cell means the setting wasn't run on that clip.
 
-| Clip | Q | Truth | baseline | every 0.25 | every 1.0 | every 2.0 | frames 2 | frames 4 | Gemma | cut-off 0.5 | cut-off 0.6 | cut-off 0.8 |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| `d1_crate_sit` | fall | no | N ✓ | N ✓ | N ✓ | N ✓ | N ✓ | N ✓ |  | N ✓ | N ✓ | N ✓ |
-| `d2_lie_down` | fall | no | Y ✗ | Y ✗ | Y ✗ | Y ✗ | Y ✗ | Y ✗ | Y ✗ | Y ✗ | Y ✗ | Y ✗ |
-| `d3_kneel_shoe` | fall | no | N ✓ | N ✓ | N ✓ | N ✓ | N ✓ | N ✓ |  | N ✓ | N ✓ | N ✓ |
-| `d4_fall_forward` | fall | yes | Y ✓ | Y ✓ | Y ✓ | Y ✓ | Y ✓ | Y ✓ |  | Y ✓ | Y ✓ | Y ✓ |
-| `d5_fall_behind_boxes` | fall | yes | Y ✓ | Y ✓ | Y ✓ | Y ✓ | Y ✓ | Y ✓ |  | Y ✓ | Y ✓ | Y ✓ |
-| `ho1_sit_floor` | fall | no | N ✓ | N ✓ | N ✓ | N ✓ | Y ✗ | N ✓ |  | N ✓ | N ✓ | N ✓ |
-| `ho2_sit_crate` | fall | no | N ✓ | N ✓ | N ✓ | N ✓ | N ✓ | N ✓ |  | N ✓ | N ✓ | N ✓ |
-| `ho3_lie_down` | fall | no | Y ✗ | Y ✗ | Y ✗ | Y ✗ | Y ✗ | Y ✗ |  | Y ✗ | Y ✗ | Y ✗ |
-| `ho4_fall_plain` | fall | yes | Y ✓ | Y ✓ | Y ✓ | Y ✓ | Y ✓ | Y ✓ |  | Y ✓ | Y ✓ | Y ✓ |
-| `ho5_fall_hidden_rack` | fall | yes | Y ✓ | Y ✓ | Y ✓ | Y ✓ | Y ✓ | Y ✓ |  | Y ✓ | Y ✓ | Y ✓ |
-| `ho6_fall_hidden_cart` | fall | yes | Y ✓ | Y ✓ | Y ✓ | Y ✓ | Y ✓ | Y ✓ |  | Y ✓ | Y ✓ | Y ✓ |
-| `ho7_crouch` | fall | no | N ✓ | N ✓ | N ✓ | N ✓ | N ✓ | N ✓ |  | N ✓ | N ✓ | N ✓ |
-| `ho8_walk` | fall | no | N ✓ | N ✓ | N ✓ | N ✓ | N ✓ | N ✓ |  | N ✓ | N ✓ | N ✓ |
-| `v1_vest_off` | vest | yes | Y ✓ | Y ✓ | Y ✓ | Y ✓ | Y ✓ | Y ✓ |  | Y ✓ | Y ✓ | Y ✓ |
-| `v2_no_vest_enters` | vest | yes | Y ✓ | Y ✓ | Y ✓ | Y ✓ | Y ✓ | Y ✓ |  | Y ✓ | Y ✓ | Y ✓ |
-| `v3_vests_turning` | vest | no | N ✓ | N ✓ | N ✓ | N ✓ | N ✓ | N ✓ |  | N ✓ | N ✓ | N ✓ |
-| `x1_pallet_blocks` | exit | yes | Y ✓ | Y ✓ | Y ✓ | Y ✓ | N ✗ | N ✗ | Y ✓ | Y ✓ | Y ✓ | N ✗ |
-| `x2_pallet_removed` | exit | yes | N ✗ | N ✗ | N ✗ | N ✗ | N ✗ | N ✗ | Y ✓ | N ✗ | N ✗ | N ✗ |
-| `x3_pallet_beside` | exit | no | N ✓ | N ✓ | N ✓ | N ✓ | N ✓ | N ✓ | N ✓ | N ✓ | N ✓ | N ✓ |
-| `m1_group_fall` | fall | yes | Y ✓ | Y ✓ | Y ✓ | Y ✓ | Y ✓ | Y ✓ |  | Y ✓ | Y ✓ | Y ✓ |
-| `m2_group_sit` | fall | no | Y ✗ | Y ✗ | N ✓ | N ✓ | N ✓ | Y ✗ | Y ✗ | Y ✗ | Y ✗ | N ✓ |
-| `m3_distant_no_vest` | vest | yes | Y ✓ | Y ✓ | Y ✓ | Y ✓ | Y ✓ | N ✗ | Y ✓ | Y ✓ | Y ✓ | Y ✓ |
+| Clip | Q | Truth | baseline | every 0.25 | every 1.0 | every 2.0 | frames 2 | frames 4 | Gemma | cut-off 0.5 | cut-off 0.6 | cut-off 0.8 | person crop |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| `d1_crate_sit` | fall | no | N ✓ | N ✓ | N ✓ | N ✓ | N ✓ | N ✓ |  | N ✓ | N ✓ | N ✓ | N ✓ |
+| `d2_lie_down` | fall | no | Y ✗ | Y ✗ | Y ✗ | Y ✗ | Y ✗ | Y ✗ | Y ✗ | Y ✗ | Y ✗ | Y ✗ | Y ✗ |
+| `d3_kneel_shoe` | fall | no | N ✓ | N ✓ | N ✓ | N ✓ | N ✓ | N ✓ |  | N ✓ | N ✓ | N ✓ | N ✓ |
+| `d4_fall_forward` | fall | yes | Y ✓ | Y ✓ | Y ✓ | Y ✓ | Y ✓ | Y ✓ |  | Y ✓ | Y ✓ | Y ✓ | Y ✓ |
+| `d5_fall_behind_boxes` | fall | yes | Y ✓ | Y ✓ | Y ✓ | Y ✓ | Y ✓ | Y ✓ |  | Y ✓ | Y ✓ | Y ✓ | Y ✓ |
+| `ho1_sit_floor` | fall | no | N ✓ | N ✓ | N ✓ | N ✓ | Y ✗ | N ✓ |  | N ✓ | N ✓ | N ✓ | N ✓ |
+| `ho2_sit_crate` | fall | no | N ✓ | N ✓ | N ✓ | N ✓ | N ✓ | N ✓ |  | N ✓ | N ✓ | N ✓ | N ✓ |
+| `ho3_lie_down` | fall | no | Y ✗ | Y ✗ | Y ✗ | Y ✗ | Y ✗ | Y ✗ |  | Y ✗ | Y ✗ | Y ✗ | Y ✗ |
+| `ho4_fall_plain` | fall | yes | Y ✓ | Y ✓ | Y ✓ | Y ✓ | Y ✓ | Y ✓ |  | Y ✓ | Y ✓ | Y ✓ | Y ✓ |
+| `ho5_fall_hidden_rack` | fall | yes | Y ✓ | Y ✓ | Y ✓ | Y ✓ | Y ✓ | Y ✓ |  | Y ✓ | Y ✓ | Y ✓ | Y ✓ |
+| `ho6_fall_hidden_cart` | fall | yes | Y ✓ | Y ✓ | Y ✓ | Y ✓ | Y ✓ | Y ✓ |  | Y ✓ | Y ✓ | Y ✓ | Y ✓ |
+| `ho7_crouch` | fall | no | N ✓ | N ✓ | N ✓ | N ✓ | N ✓ | N ✓ |  | N ✓ | N ✓ | N ✓ | N ✓ |
+| `ho8_walk` | fall | no | N ✓ | N ✓ | N ✓ | N ✓ | N ✓ | N ✓ |  | N ✓ | N ✓ | N ✓ | N ✓ |
+| `v1_vest_off` | vest | yes | Y ✓ | Y ✓ | Y ✓ | Y ✓ | Y ✓ | Y ✓ |  | Y ✓ | Y ✓ | Y ✓ | Y ✓ |
+| `v2_no_vest_enters` | vest | yes | Y ✓ | Y ✓ | Y ✓ | Y ✓ | Y ✓ | Y ✓ |  | Y ✓ | Y ✓ | Y ✓ | Y ✓ |
+| `v3_vests_turning` | vest | no | N ✓ | N ✓ | N ✓ | N ✓ | N ✓ | N ✓ |  | N ✓ | N ✓ | N ✓ | Y ✗ |
+| `x1_pallet_blocks` | exit | yes | Y ✓ | Y ✓ | Y ✓ | Y ✓ | N ✗ | N ✗ | Y ✓ | Y ✓ | Y ✓ | N ✗ |  |
+| `x2_pallet_removed` | exit | yes | N ✗ | N ✗ | N ✗ | N ✗ | N ✗ | N ✗ | Y ✓ | N ✗ | N ✗ | N ✗ |  |
+| `x3_pallet_beside` | exit | no | N ✓ | N ✓ | N ✓ | N ✓ | N ✓ | N ✓ | N ✓ | N ✓ | N ✓ | N ✓ |  |
+| `m1_group_fall` | fall | yes | Y ✓ | Y ✓ | Y ✓ | Y ✓ | Y ✓ | Y ✓ |  | Y ✓ | Y ✓ | Y ✓ | Y ✓ |
+| `m2_group_sit` | fall | no | Y ✗ | Y ✗ | N ✓ | N ✓ | N ✓ | Y ✗ | Y ✗ | Y ✗ | Y ✗ | N ✓ | Y ✗ |
+| `m3_distant_no_vest` | vest | yes | Y ✓ | Y ✓ | Y ✓ | Y ✓ | Y ✓ | N ✗ | Y ✓ | Y ✓ | Y ✓ | Y ✓ | Y ✓ |
 
-## Failures at the baseline (and with Gemma)
-Wrong answers, missed or false events, and catches that start more than 1 s late. Each strip shows every look with its P(yes). Border: green = labelled 'yes', amber = `unclear`, grey = 'no'.
+## Failures at the baseline, with Gemma and with the person crop
+Wrong answers, missed or false events, and catches that start more than 1 s late. Each strip shows every look with its P(yes). Border: green = labelled 'yes', amber = `unclear`, grey = 'no'. With the person crop, the cut-out boxes are drawn in cyan.
 
 - **`d2_lie_down`** (fall, baseline): 3 false events. Highest P(yes) 0.91. [strip](failures/d2_lie_down__fall__base.jpg)
 - **`ho3_lie_down`** (fall, baseline): 1 false event. Highest P(yes) 0.93. [strip](failures/ho3_lie_down__fall__base.jpg)
@@ -122,23 +137,28 @@ Wrong answers, missed or false events, and catches that start more than 1 s late
 - **`d2_lie_down`** (fall, Gemma): 2 false events. Highest P(yes) 1.00. [strip](failures/d2_lie_down__fall__gemma.jpg)
 - **`x1_pallet_blocks`** (exit, Gemma): first 'yes' 1.75 s after the labelled start; only 9 of 13 looks in the 'yes' period reached the cut-off. Highest P(yes) 1.00. [strip](failures/x1_pallet_blocks__exit__gemma.jpg)
 - **`m2_group_sit`** (fall, Gemma): 1 false event. Highest P(yes) 0.90. [strip](failures/m2_group_sit__fall__gemma.jpg)
+- **`d2_lie_down`** (fall, person crop): 2 false events. Highest P(yes) 0.91. [strip](failures/d2_lie_down__fall__crop_person.jpg)
+- **`ho3_lie_down`** (fall, person crop): 1 false event. Highest P(yes) 0.92. [strip](failures/ho3_lie_down__fall__crop_person.jpg)
+- **`v3_vests_turning`** (vest, person crop): 1 false event. Highest P(yes) 0.94. [strip](failures/v3_vests_turning__vest__crop_person.jpg)
+- **`m2_group_sit`** (fall, person crop): 1 false event. Highest P(yes) 0.88. [strip](failures/m2_group_sit__fall__crop_person.jpg)
+- **`m3_distant_no_vest`** (vest, person crop): first 'yes' 5.25 s after the labelled start; only 2 of 12 looks in the 'yes' period reached the cut-off. Highest P(yes) 0.90. [strip](failures/m3_distant_no_vest__vest__crop_person.jpg)
 
 ## Appendix: look-by-look accuracy
 Individual looks, `unclear` looks left out. *Yes looks found*: looks inside a labelled 'yes' period that reached the cut-off. *No looks right*: looks outside any 'yes' period that stayed below it.
 
 **Yes looks found**
 
-| Question | baseline | every 0.25 | every 1.0 | every 2.0 | frames 2 | frames 4 | Gemma | cut-off 0.5 | cut-off 0.6 | cut-off 0.8 |
-|---|---|---|---|---|---|---|---|---|---|---|
-| `fall` | 95% | 96% | 92% | 88% | 55% | 80% | – | 100% | 98% | 92% |
-| `vest` | 98% | 99% | 95% | 100% | 75% | 73% | 83% | 100% | 100% | 86% |
-| `exit` | 13% | 13% | 18% | 17% | 0% | 0% | 70% | 39% | 30% | 0% |
+| Question | baseline | every 0.25 | every 1.0 | every 2.0 | frames 2 | frames 4 | Gemma | cut-off 0.5 | cut-off 0.6 | cut-off 0.8 | person crop |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| `fall` | 95% | 96% | 92% | 88% | 55% | 80% | – | 100% | 98% | 92% | 98% |
+| `vest` | 98% | 99% | 95% | 100% | 75% | 73% | 83% | 100% | 100% | 86% | 77% |
+| `exit` | 13% | 13% | 18% | 17% | 0% | 0% | 70% | 39% | 30% | 0% |  |
 
 **No looks right**
 
-| Question | baseline | every 0.25 | every 1.0 | every 2.0 | frames 2 | frames 4 | Gemma | cut-off 0.5 | cut-off 0.6 | cut-off 0.8 |
-|---|---|---|---|---|---|---|---|---|---|---|
-| `fall` | 90% | 90% | 90% | 92% | 95% | 94% | 75% | 86% | 86% | 95% |
-| `vest` | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% |
-| `exit` | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% |
+| Question | baseline | every 0.25 | every 1.0 | every 2.0 | frames 2 | frames 4 | Gemma | cut-off 0.5 | cut-off 0.6 | cut-off 0.8 | person crop |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| `fall` | 90% | 90% | 90% | 92% | 95% | 94% | 75% | 86% | 86% | 95% | 90% |
+| `vest` | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 85% |
+| `exit` | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% |  |
 

@@ -19,5 +19,5 @@ x1_pallet_blocks,exit,flow_week5,no,1,week5_exit_wall,pallet pushed in front of 
 x2_pallet_removed,exit,flow_week5,no,1,week5_exit_wall,pallet moved away from the exit door
 x3_pallet_beside,exit,flow_week5,yes,1,week5_exit_wall,pallet left beside the door; door clear
 m1_group_fall,fall,flow_week5,no,3,week5_racking,three workers; one trips and falls
-m2_group_sit,fall,flow_week5,yes,3,week5_racking,three workers; one sits on the floor
+m2_group_sit,fall,flow_week5,yes,4,week5_racking,three workers; one sits on the floor
 m3_distant_no_vest,vest,flow_week5,no,4,week5_racking,small distant worker with no vest walks in at the back

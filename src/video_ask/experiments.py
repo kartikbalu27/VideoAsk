@@ -1,6 +1,6 @@
 """Run the Part 1 experiments in configs/experiments.yaml over every clip in data/clips.csv.
 
-    video-ask experiment A [B C D E | all] [--dry-run]
+    video-ask experiment A [B C D E F | all] [--dry-run]
 
 Each setting's outputs go to out/experiments/<setting_id>/<clip_id>__<question_id>/ (git-ignored). The answers
 live in the cache, so Step 4 can rebuild everything without calling anything.
@@ -27,12 +27,14 @@ def load() -> dict:
 def setting_id(change: dict) -> str:
     if not change:
         return "base"
-    return "_".join(f"{k}{v}" if k != "model" else str(v) for k, v in change.items())
+    names = {"model": "{v}", "crop": "crop_{v}"}
+    return "_".join(names.get(k, "{k}{v}").format(k=k, v=v) for k, v in change.items())
 
 
 def settings(names: list[str]) -> list[tuple[str, str, dict]]:
     """[(experiment, setting_id, full settings)] for the named experiments, in order, without duplicates.
-    An experiment's optional `clips` list is passed along as settings["clips"] (None = every clip)."""
+    An experiment's optional `clips` and `questions` lists are passed along as settings["clips"] and
+    settings["questions"] (None = all)."""
     cfg = load()
     if names == ["all"]:
         names = list(cfg["experiments"])
@@ -44,7 +46,9 @@ def settings(names: list[str]) -> list[tuple[str, str, dict]]:
             sid = setting_id(change)
             if sid not in seen:
                 seen.add(sid)
-                out.append((n, sid, {**cfg["baseline"], **change, "clips": cfg["experiments"][n].get("clips")}))
+                exp = cfg["experiments"][n]
+                out.append((n, sid, {**cfg["baseline"], **change, "clips": exp.get("clips"),
+                                     "questions": exp.get("questions")}))
     return out
 
 
@@ -72,13 +76,15 @@ def run_all(names: list[str], dry_run: bool = False, max_requests: int = 2500) -
             if unknown:
                 raise SystemExit(f"{exp}: clips not in data/clips.csv: {', '.join(sorted(unknown))}")
             print(f"  (only {len(subset)} clips: {', '.join(subset)})")
+        if s["questions"]:
+            print(f"  (only questions: {', '.join(s['questions'])})")
         for cid, qid, text in todo:
-            if subset and cid not in subset:
+            if (subset and cid not in subset) or (s["questions"] and qid not in s["questions"]):
                 continue
             out = OUT / sid / f"{cid}__{qid}"
             budget = max_requests - total_new
             r = run(DATA / cid / "clip.mp4", text, out, model=s["model"], every=s["every"], frames=s["frames"],
-                    cutoff=s["cutoff"], max_requests=budget, dry_run=dry_run, quiet=True,
+                    cutoff=s["cutoff"], crop=s["crop"], max_requests=budget, dry_run=dry_run, quiet=True,
                     retries=2 if s["model"] == "gemma" else 1)
             if dry_run:
                 fresh = [k for k in r["new_keys"] if k not in planned]
