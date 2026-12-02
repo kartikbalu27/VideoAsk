@@ -19,7 +19,7 @@ from typing import Callable
 
 from . import __version__, crop as person_crop, evidence, looks, models
 from .cache import Cache, key
-from .config import CACHE, build_prompt, load_env, model_settings
+from .config import CACHE, ROOT, build_prompt, load_env, model_settings
 from .events import build_events, event_of
 
 EST_TOKENS_PER_TILE = 850  # Jev, one 512x384 image (Week 4)
@@ -166,7 +166,7 @@ def run(video: Path, question: str, out: Path, model: str = "jev", every: float 
     happened = bool(events)
     incomplete = not happened and (failed + invalid) > 0
     result = {
-        "question": question, "video": str(video), "answer": "yes" if happened else ("incomplete" if incomplete else "no"),
+        "question": question, "video": _shown_path(video), "answer": "yes" if happened else ("incomplete" if incomplete else "no"),
         "happened": happened, "events": [e.as_dict() for e in events],
         "highest_looks": [{"time_s": r["time_s"], "p_yes": round(r["p_yes"], 4)} for r in top],
         "model": model, "model_id": model_id,
@@ -185,6 +185,15 @@ def run(video: Path, question: str, out: Path, model: str = "jev", every: float 
         say(f"  warning: {failed} failed calls and {invalid} invalid answers; re-run to retry the failed ones.")
     say(f"  {len(rows)} looks, {new_calls} new calls, ${cost:.5f}, {seconds:.1f} s -> {out}")
     return result
+
+
+def _shown_path(video: Path) -> str:
+    """The video path for result.json: relative to the repo when it's inside it, so outputs don't carry local
+    folder names (which include the user's name); otherwise as typed."""
+    try:
+        return str(video.resolve().relative_to(ROOT))
+    except ValueError:
+        return str(video)
 
 
 def summary_line(r: dict) -> str:

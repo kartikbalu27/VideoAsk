@@ -50,7 +50,7 @@ Fallback for `v1`: "A man in an orange hi-vis vest at a workbench takes off the 
 
 ## After generating
 ```bash
-cd "/Users/venkatbalu/dev/Fortune AI/week5" && source .venv/bin/activate
+cd week5 && source .venv/bin/activate
 python scripts/import_clips.py        # copies the clips into data/<clip_id>/clip.mp4
 python scripts/contact_sheet.py       # 0.25 s contact sheets for labelling
 ```
