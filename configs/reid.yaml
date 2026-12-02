@@ -1,0 +1,32 @@
+# Part 2: can Jev tell whether it's the same person? Every setting the reid package uses lives here.
+
+detector:            # one detector for every tracker, so methods differ only in how they re-join pieces
+  weights: models/yolo11n-pose.pt   # Week 4's model; person boxes only
+  conf: 0.25                        # Week 4's threshold
+  imgsz: 1280                       # the clips' own width (Part 1 found 640 loses small people)
+
+trackers:            # name -> Ultralytics tracker config
+  bytetrack: bytetrack.yaml                     # plain ByteTrack: gives the shared track pieces
+  botsort: configs/trackers/botsort_reid.yaml   # BoT-SORT + re-ID, Ultralytics defaults otherwise
+  botsort_long: configs/trackers/botsort_reid_long.yaml   # same, but keeps lost people for 30 s
+
+week4:               # Week 4's stitching (week4/configs/default.yaml), as delivered
+  det_min_conf: 0.3
+  dup_overlap: 0.7
+  stitch_gap_s: 2.0
+  stitch_dist_h: 0.75
+  ref_window_s: 3.0
+
+jev:
+  model_id: jev-1.14.0
+  price_per_m_input_tokens: 0.042
+  cutoff: 0.7        # join the best candidate if P(same) >= this; experiment E varies it
+  prompts:           # one per view; the pictures are laid out as the prompt says
+    crop: "The left picture and the right picture each show one person. Is it the same person in both pictures?"
+    whole: >-
+      The left picture and the right picture are two frames from the same camera. In each, one person is
+      marked with a red box. Is the person in the red box on the left the same person as the person in the
+      red box on the right?
+    multi: >-
+      The top-left, top-right and bottom-left pictures show one person at different moments. Is the person in
+      the bottom-right picture the same person?

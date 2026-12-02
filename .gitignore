@@ -8,3 +8,6 @@ data/*/frames/
 out/
 data/*/contact_sheet.jpg
 models/
+
+data/reid/*/clip.mp4
+data/reid/*/contact_sheet.jpg
