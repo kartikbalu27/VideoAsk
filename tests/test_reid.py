@@ -200,3 +200,51 @@ def test_read_frames_and_judge_cache(tmp_path):
     assert j([a], b) == 0.8 and len(calls) == 1 and j.cost > 0
     j2 = JevJudge(**kw, call=fake)
     assert j2([a], b) == 0.8 and len(calls) == 1 and j2.new_calls == 0  # from the cache
+
+
+# ---- the easy-case gate ----
+
+def test_gate_pairs_and_verdict(tmp_path):
+    from reid import gate
+
+    # A: piece 1 until 2 s, back as piece 3 from 4 s; B (piece 9, far to the right) in view throughout
+    d = _write_clip(tmp_path, ["1,0,2,A,start,drafter,", "9,0,9.9,B,start,drafter,", "3,4,9.9,A,behind,drafter,"],
+                    {1: [(0.0, 2.0)], 9: [(0.0, 9.9)], 3: [(4.0, 9.9)]})
+    (d / "clips.csv").write_text("clip_id,kind,people,events,notes\nc1,easy,2,,\n")
+    pairs = gate.all_pairs(d)
+    same = [p for p in pairs if p.kind == "same"]
+    diff = [p for p in pairs if p.kind == "different"]
+    assert len(same) == len(diff) == 25
+    assert sorted({p.before[0].t for p in same}) == [0.8, 1.1, 1.4, 1.7, 2.0]  # 10 fps, at least 0.25 s apart
+    assert sorted({p.after[0].t for p in same}) == [4.0, 4.3, 4.6, 4.9, 5.2]
+    assert {p.before[1].tid for p in diff} == {9} and {p.after[1].tid for p in diff} == {3}
+    assert all(p.before[0].i == q.before[0].i for p, q in zip(same, diff))  # same moments
+    assert gate.verdict(pairs)[0] == "INCOMPLETE"
+    for p in pairs:
+        p.p_same = 0.9 if p.kind == "same" else 0.1
+    assert gate.verdict(pairs)[0] == "PASS"
+    for p in diff[:3]:
+        p.p_same = 0.75  # 3 different pairs at 0.7 or above: one too many, though 88% right overall fails too
+    result, lines = gate.verdict(pairs)
+    assert result == "FAIL" and any(l.startswith("FAIL different pairs at 0.7") for l in lines)
+
+
+def test_gate_views_are_spaced():
+    from reid.gate import _views
+
+    seen = [(Frame(i, i / 24, []), Box(0, 0, 1, 1, 0.9, 1)) for i in range(48)]
+    back = _views(seen, True)
+    assert [f.i for f, _ in back] == [23, 29, 35, 41, 47]
+    assert [f.i for f, _ in _views(seen, False)] == [0, 6, 12, 18, 24]
+
+
+def test_gate_skips_views_with_someone_else_in_the_cutout():
+    from reid.gate import _seen, crowded
+
+    # person 1 at x 100-200; person 2 right next to them; a low-confidence box (not counted) further on
+    f = Frame(0, 0.0, [Box(100, 100, 200, 400, 0.9, 1), Box(210, 100, 310, 400, 0.9, 2),
+                       Box(800, 100, 900, 400, 0.3, 9)])
+    g = Frame(1, 0.1, [Box(100, 100, 200, 400, 0.9, 1), Box(900, 100, 1000, 400, 0.9, 2)])
+    assert crowded(f, f.boxes[0], (1280, 720)) > 0.25 and crowded(g, g.boxes[0], (1280, 720)) == 0.0
+    seg_ = seg(1, 0, 1, "A")
+    assert [fr.i for fr, _ in _seen([f, g], seg_, (1280, 720))] == [1] and len(_seen([f, g], seg_)) == 2

@@ -5,6 +5,7 @@
     reid sheets [clip ...]             contact sheets with ByteTrack IDs, for labelling
     reid pieces <clip>                 list a clip's ByteTrack pieces (id, from, to)
     reid check-labels                  validate data/reid/clips.csv and every people.csv
+    reid gate [--dry-run]              Step 2: Jev on same / different pairs from the easy clips -> reports/part2_gate.md
 
 With no clip names, track and sheets cover every clip in data/reid/clips.csv.
 """
@@ -28,6 +29,9 @@ def main(argv: list[str] | None = None) -> int:
     pc = sub.add_parser("pieces", help="list a clip's ByteTrack pieces")
     pc.add_argument("clip")
     sub.add_parser("check-labels", help="validate the clip list and identity labels")
+    g = sub.add_parser("gate", help="the easy-case gate (calls Jev; cached)")
+    g.add_argument("--dry-run", action="store_true", help="count the calls needed; call nothing")
+    g.add_argument("--max-requests", type=int, default=300)
     a = p.parse_args(argv)
 
     from .data import clips
@@ -74,6 +78,20 @@ def main(argv: list[str] | None = None) -> int:
         print("\n".join(lines))
         print("PASS" if ok else "NOT PASSED (see FAIL / WAIT lines above)")
         return 0 if ok else 1
+    elif a.cmd == "gate":
+        from .gate import all_pairs, judge, write_report
+
+        pairs = all_pairs()
+        stats = judge(pairs, dry_run=a.dry_run, max_requests=a.max_requests)
+        n_same = sum(p.kind == "same" for p in pairs)
+        if a.dry_run:
+            print(f"{len(pairs)} pairs ({n_same} same, {len(pairs) - n_same} different); "
+                  f"{stats['new_calls']} not cached yet (about ${stats['new_calls'] * 1700 * 0.042 / 1e6:.4f})")
+            return 0
+        result = write_report(pairs, stats)
+        print(f"{len(pairs)} pairs; {stats['new_calls']} new calls ({stats['failed']} failed), ${stats['cost']:.4f}")
+        print(f"gate: {result}  -> reports/part2_gate.md")
+        return 0 if result == "PASS" else 1
     else:
         p.print_help()
     return 0
