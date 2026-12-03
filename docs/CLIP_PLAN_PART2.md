@@ -2,6 +2,8 @@
 
 *Week 5, Part 2, Step 1. Written 2026-12-01; prompts written out in full on 2026-12-02. All clips are AI-generated (Google Flow): no real people, no customer footage.*
 
+> **Status (2026-12-03):** only `e1`–`e3` have been generated; Flow credits ran out. The other 8 clips are deferred until there are credits, so Part 2 runs on the three easy clips only (`data/reid/clips.csv`). The Part 1 clips aren't used: nobody in them disappears and comes back.
+
 Each clip has 2–3 people, and at least one of them disappears and then reappears: behind something, after passing someone, or after leaving the frame.
 
 ## How to generate

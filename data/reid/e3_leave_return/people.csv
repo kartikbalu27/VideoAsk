@@ -1,0 +1,6 @@
+track_id,from_s,to_s,person,event,checked,notes
+1,0,2.46,A,start,drafter,green jacket; walks out on the right
+2,0,9.96,B,start,drafter,red top; scanning at the racking the whole time
+9,1.79,2.29,unclear,other,drafter,low-confidence box (0.30) at the right edge as the man leaves; maybe part of him or the racking upright
+40,5.71,9.96,A,returns,drafter,green jacket comes back from the right carrying a box
+44,6,9.96,unclear,other,drafter,not a person: low-confidence box (0.31) on the racking upright at the right edge

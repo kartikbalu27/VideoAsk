@@ -2,11 +2,3 @@ clip_id,kind,people,events,notes
 e1_behind_stack,easy,2,behind,red hoodie walks behind the stack; orange jacket stays
 e2_crossing,easy,2,passing,blue overalls passes in front of orange jacket
 e3_leave_return,easy,2,returns,green jacket leaves right and comes back with a box
-l1_behind_stack,lookalike,2,behind,bearded worker goes behind the stack and comes out next to the clean-shaven one
-l2_crossing,lookalike,2,passing,worker with the red tool pouch passes in front of the other
-l3_leave_return,lookalike,2,returns,bearded worker leaves right and comes back
-l4_newcomer,lookalike,3,behind;enters,bearded worker hidden behind the stack while a third look-alike with a clipboard walks in
-l5_both_behind,lookalike,2,behind,both go behind the stack and come out on the opposite sides
-g1_long_easy,long_gap,2,returns,red hoodie out of frame for about 5 s
-g2_long_lookalike,long_gap,2,returns,bearded worker out of frame for about 5 s
-f1_fall_behind,fall,3,fall,red hard hat falls behind a waist-high row of boxes and gets up

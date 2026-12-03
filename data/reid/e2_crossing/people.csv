@@ -1,0 +1,4 @@
+track_id,from_s,to_s,person,event,checked,notes
+1,0,3.58,B,start,drafter,orange jacket; enters from the right edge; lost when the man passes in front at 3.6 s
+3,0.12,7.79,A,start,drafter,blue overalls; at the left edge from the first frame (box from 0.12 s)
+4,3.79,7.46,B,passing,drafter,orange jacket after the man has passed in front of her
