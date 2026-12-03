@@ -9,7 +9,7 @@ Ask any video a plain yes/no question, such as *"Has anyone fallen and is now on
 
 It works on any video and any question with no code changes. It uses **Jev** by default and can switch to **Gemma** with one flag.
 
-Results on our test clips are in [`reports/part1.md`](reports/part1.md). What worked and what didn't is in [`docs/SUMMARY.md`](docs/SUMMARY.md), and known limits are in [`docs/GAPS.md`](docs/GAPS.md).
+Results on our test clips are in [`reports/part1.md`](reports/part1.md), and Part 2 (can Jev tell whether it's the same person?) is in [`reports/part2.md`](reports/part2.md). What worked and what didn't is in [`docs/SUMMARY.md`](docs/SUMMARY.md), and known limits are in [`docs/GAPS.md`](docs/GAPS.md).
 
 ## Install
 
@@ -98,3 +98,21 @@ pytest -q                       # unit tests, with fake models and no API calls
 ```
 
 To add a test question, add it to [`configs/questions.yaml`](configs/questions.yaml), list it against its clips in `data/clips.csv`, and label the clips in `data/<clip_id>/labels.csv`. To add an experiment, add an entry to [`configs/experiments.yaml`](configs/experiments.yaml) that changes one setting from the baseline.
+
+## Part 2: re-identifying a person (`reid`)
+
+Part 2 asked whether Jev can tell if someone who reappears is the same person seen before. It compared Jev with Week 4's stitching and with BoT-SORT. The code is in `src/reid/` and the settings are in [`configs/reid.yaml`](configs/reid.yaml). It needs the `[crop]` extras and the detector weights in `models/`, as for `--crop person`.
+
+The clips are git-ignored. Put each Flow clip at `~/Documents/Fortune AI Docs/Week 5/Clips/Part 2/<clip_id>.mp4`, as listed in `data/reid/clips.csv`, and then run:
+
+```bash
+reid import          # copy the clips into data/reid/<clip>/clip.mp4
+reid track           # detector + ByteTrack, BoT-SORT and BoT-SORT (30 s buffer); writes the committed track files
+reid sheets          # contact sheets with track IDs, for labelling data/reid/<clip>/people.csv
+reid check-labels    # checks every people.csv against its track pieces
+reid gate            # the easy-case gate: Jev on same/different pairs (cached) -> reports/part2_gate.md
+reid evaluate        # rebuilds reports/part2.md from the tracks, labels and cache, with no model calls
+```
+
+`reid gate --dry-run` counts the Jev calls a run would make without calling anything. The track files, labels and gate answers (`reports/part2_gate.csv`) are committed, so `reid evaluate` works without the clips. `reid gate` needs the clips, because it redraws the pictures, but every answer comes from the cache, so a re-run costs nothing.
+

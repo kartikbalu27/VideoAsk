@@ -6,7 +6,7 @@
 The folder holds:
   Week 5 Summary.md          docs/SUMMARY.md (for --part 1, only the Part 1 half)
   List of Gaps (Week 5).md   docs/GAPS.md
-  Results/                   reports/ (part1.md, its failure strips, part1_clips.csv)
+  Results/                   reports/ (part1.md and part2.md, the Part 2 gate, failure strips, CSVs)
   Demos/<name>/              the tool's output on one clip (rebuilt from the cache, no model calls) + clip.mp4
   video-ask-repo.zip         `git archive HEAD`: committed files only, so .env, .venv/, out/ and the clips are left out
 
@@ -47,6 +47,7 @@ def summary(part: str) -> str:
         text = text.replace("# Week 5: what worked and what didn't", "# Week 5, Part 1: what worked and what didn't", 1)
     # Links inside the repo -> files in this folder.
     text = text.replace("[`reports/part1.md`](../reports/part1.md)", "[the results report](Results/part1.md)")
+    text = text.replace("[`reports/part2.md`](../reports/part2.md)", "[the Part 2 results](Results/part2.md)")
     text = text.replace("[`GAPS.md`](GAPS.md)", f"[the list of gaps](<{GAPS_NAME}>)")
     if "](../" in text or "](GAPS.md)" in text:
         raise SystemExit("docs/SUMMARY.md has a repo link the package doesn't rewrite; add it to summary()")

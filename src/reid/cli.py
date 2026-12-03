@@ -5,6 +5,7 @@
     reid sheets [clip ...]             contact sheets with ByteTrack IDs, for labelling
     reid pieces <clip>                 list a clip's ByteTrack pieces (id, from, to)
     reid check-labels                  validate data/reid/clips.csv and every people.csv
+    reid evaluate                      Step 4: reports/part2.md from tracks, labels and cached answers (no calls)
     reid gate [--dry-run]              Step 2: Jev on same / different pairs from the easy clips -> reports/part2_gate.md
 
 With no clip names, track and sheets cover every clip in data/reid/clips.csv.
@@ -29,6 +30,7 @@ def main(argv: list[str] | None = None) -> int:
     pc = sub.add_parser("pieces", help="list a clip's ByteTrack pieces")
     pc.add_argument("clip")
     sub.add_parser("check-labels", help="validate the clip list and identity labels")
+    sub.add_parser("evaluate", help="rebuild reports/part2.md (no model calls)")
     g = sub.add_parser("gate", help="the easy-case gate (calls Jev; cached)")
     g.add_argument("--dry-run", action="store_true", help="count the calls needed; call nothing")
     g.add_argument("--max-requests", type=int, default=300)
@@ -78,6 +80,11 @@ def main(argv: list[str] | None = None) -> int:
         print("\n".join(lines))
         print("PASS" if ok else "NOT PASSED (see FAIL / WAIT lines above)")
         return 0 if ok else 1
+    elif a.cmd == "evaluate":
+        from .evaluate import REPORT, build
+
+        build()
+        print(f"wrote {REPORT.relative_to(REPORT.parents[1])}")
     elif a.cmd == "gate":
         from .gate import all_pairs, judge, write_report
 

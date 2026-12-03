@@ -49,3 +49,33 @@
 51. **Part 2 replays Week 4's stitching on new detections, not Week 4's own.**
     - Every Part 2 method (ByteTrack, Week 4 stitching, BoT-SORT and Jev) works from one detector run at 1280 px with confidence 0.25, so they differ only in how they re-join people. Week 4 ran the same model at 640 px.
     - At 1280 px, more small or partly hidden people are found, so tracks may break in different places than they would have in Week 4. The stitching rule and its numbers (2 s, 0.75 standing heights, confidence 0.3) are exactly as delivered; only its input boxes differ.
+52. **Part 2 was tested on 3 easy clips only.**
+    - Flow credits ran out after the three easy clips (`e1`–`e3`: two people dressed very differently, one disappears once). That's 3 reappearances, with gaps of 0.2, 2.0 and 3.25 s.
+    - The eight other planned clips weren't made, so these weren't tested at all:
+      - look-alikes (same uniform, one small difference), the case where mix-ups matter most
+      - gaps of about 5 s
+      - a fall behind boxes with three people
+    - Their prompts are ready in `docs/CLIP_PLAN_PART2.md`.
+    - The Part 1 clips with several people weren't used, because nobody in them disappears and comes back.
+    - Since Jev failed the easy clips, the missing clips matter mainly for comparing the free methods, or for testing another model or view.
+53. **The easy-case gate used clear views only, and its pairs are correlated.**
+    - A view was skipped if its cut-out also held more than 25% of another person. This rule was added after looking at the pictures, before any result: in `e2` the two walk side by side from 2.5 to 4.6 s, so each one's cut-out was mostly the other person.
+    - In real use, the last view before someone disappears is often the crowded or half-hidden one. So the gate was, if anything, easier than real re-joining, and Jev still failed it.
+    - The 130 pairs come from 3 reappearances, with views 0.25 s apart, so they amount to 3 events, not 130 independent tests.
+    - The pass rule's limit on "different" pairs at 0.7 or above was raised from 1 to 2 when the gate grew to about 150 pairs. That was before any result, and it made no difference: no "different" pair scored above 0.13.
+54. **BoT-SORT was run as shipped, and its re-ID rarely gets a say.**
+    - It ran with Ultralytics' defaults, plus a 30 s buffer variant. `model: auto` takes appearance features from the detector, not from a dedicated re-ID model trained to tell people apart.
+    - Appearance is only compared for a lost person whose predicted box still overlaps the new detection (IoU ≥ 0.5, `proximity_thresh`). After a 2–3 s disappearance that's rarely true, so in `e1` and `e3` appearance was never consulted, and the 30 s buffer changed nothing.
+    - A lower `proximity_thresh`, or a dedicated re-ID model, might let BoT-SORT re-join people by appearance. Neither was tried: BoT-SORT was the comparison, not the subject, and tuning it on 3 reappearances would mean little.
+55. **Jev was tried with one view and one prompt only.**
+    - The gate showed two cut-outs side by side with the plain question "Is it the same person in both pictures?". Jev failed it, so as the brief says, the experiment stopped there.
+    - These weren't tested:
+      - the whole frame with the person outlined (experiment B)
+      - several pictures of the person from before (experiment C)
+      - other cut-offs as a re-joining method (experiment E)
+      - other wordings, such as asking about the clothes instead of "same person"
+    - Jev wasn't run as a re-joining method, so the comparison with Week 4 and BoT-SORT covers the free methods only.
+    - The failures were mostly a change of viewpoint (from behind, then from the front) or being half-hidden. That suggests more than one picture of the person (C) is the variant most likely to help.
+56. **How published and sports trackers handle reappearances wasn't researched.**
+    - The brief asks for this. It was deferred with the extra clips, because the ideas it would produce (best-view selection, banks of past views, joint assignment, direction of travel) need look-alike and multi-return clips to test.
+    - With only 3 easy reappearances there was nothing to test them on.
