@@ -1,5 +1,6 @@
 """Part 2 command line: can Jev tell whether it's the same person?
 
+    reid import                        copy the Flow clips into data/reid/<clip>/clip.mp4
     reid track [clip ...] [--redo]     run the detector with every tracker -> data/reid/<clip>/tracks_*.jsonl
     reid sheets [clip ...]             contact sheets with ByteTrack IDs, for labelling
     reid pieces <clip>                 list a clip's ByteTrack pieces (id, from, to)
@@ -18,6 +19,7 @@ def main(argv: list[str] | None = None) -> int:
     argv = sys.argv[1:] if argv is None else argv
     p = argparse.ArgumentParser(prog="reid", description=__doc__.split("\n")[0])
     sub = p.add_subparsers(dest="cmd")
+    sub.add_parser("import", help="copy the Flow clips into data/reid/<clip>/clip.mp4")
     t = sub.add_parser("track", help="run the detector with every tracker")
     t.add_argument("clips", nargs="*")
     t.add_argument("--redo", action="store_true", help="re-run even if the track file exists")
@@ -31,6 +33,27 @@ def main(argv: list[str] | None = None) -> int:
     from .data import clips
 
     every = [c["clip_id"] for c in clips()]
+    if a.cmd == "import":
+        import shutil
+        from pathlib import Path
+
+        from .data import DATA
+
+        src_dir = Path.home() / "Documents" / "Fortune AI Docs" / "Week 5" / "Clips" / "Part 2"
+        missing = []
+        for cid in every:
+            dest, src = DATA / cid / "clip.mp4", src_dir / f"{cid}.mp4"
+            if dest.exists():
+                continue
+            if not src.exists():
+                missing.append(cid)
+                continue
+            dest.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(src, dest)
+            print(f"  copied {cid}")
+        print(f"{len(every) - len(missing)} of {len(every)} clips in place" +
+              (f"; missing from Clips/Part 2: {', '.join(missing)}" if missing else ""))
+        return 0 if not missing else 1
     if a.cmd == "track":
         from .tracking import track_clips
 
